@@ -1,0 +1,83 @@
+{
+  "companyName": "Quantico Security Solutions (Pty) Ltd",
+  "shortName": "Quantico Security",
+  "domain": "https://quanticosecurity.co.za",
+  "logo": {
+    "src": "/assets/aistudio/cropped-Security-Shield-Logo-3-300x227_4947c33f.png",
+    "alt": "Quantico Security Solutions logo featuring a security shield, CCTV camera, and padlock"
+  },
+  "contact": {
+    "phoneDisplay": "010 412 0070",
+    "phoneHref": "tel:+27104120070",
+    "whatsappDisplay": "060 997 4683",
+    "whatsappHref": "https://wa.me/27609974683",
+    "email": "info@quanticosecurity.co.za",
+    "emailHref": "mailto:info@quanticosecurity.co.za",
+    "address": {
+      "street": "Maude Street, Sandown West Tower, 2nd Floor",
+      "landmark": "Nelson Mandela Square",
+      "suburb": "Sandton",
+      "postalCode": "2196",
+      "city": "Johannesburg",
+      "province": "Gauteng",
+      "country": "ZA",
+      "fullFormatted": "Maude Street, Sandown West Tower, 2nd Floor, Nelson Mandela Square, Sandton, 2196"
+    },
+    "hours": [
+      { "days": "Monday - Friday", "time": "07:30 - 17:30" },
+      { "days": "Saturday", "time": "08:30 - 13:30" },
+      { "days": "Emergency Callouts", "time": "By Prior Arrangement" }
+    ]
+  },
+  "serviceAreas": [
+    "Johannesburg",
+    "Sandton",
+    "Pretoria",
+    "Midrand",
+    "Centurion",
+    "Fourways",
+    "Randburg",
+    "Roodepoort",
+    "Bedfordview"
+  ],
+  "utilityBar": {
+    "regionsText": "Johannesburg • Pretoria • Gauteng"
+  },
+  "navigation": [
+    { "label": "Home", "path": "/" },
+    { "label": "About", "path": "/about" },
+    { "label": "Services", "path": "/services" },
+    { "label": "Residential", "path": "/residential" },
+    { "label": "Contact", "path": "/contact" }
+  ],
+  "primaryCtaLabel": "Get a Quote",
+  "onlineStore": {
+    "enabled": false,
+    "label": "Online Store",
+    "url": "https://shop.quanticosecurity.co.za",
+    "description": "Stage 2 placeholder hook: set enabled to true when the standalone hardware store subdomain is live."
+  },
+  "credentials": {
+    "yearsExperience": "10+ Years Experience",
+    "googleRating": "5.0 Google Rating",
+    "barkStatus": "Bark Top-Ranked Pro"
+  },
+  "footer": {
+    "summary": "Established electronic security installation and repair specialists protecting residential estates, private homes, and commercial properties across Johannesburg, Sandton, and Pretoria.",
+    "quickLinksTitle": "Navigation",
+    "servicesTitle": "Core Services",
+    "servicesLinks": [
+      { "label": "CCTV Camera Systems", "path": "/services#cctv-camera-systems" },
+      { "label": "Alarm Systems", "path": "/services#alarm-systems" },
+      { "label": "Access Control & Maglocks", "path": "/services#access-control" },
+      { "label": "Electric Fencing", "path": "/services#electric-fencing" },
+      { "label": "Gate Motors & Boom Gates", "path": "/services#gate-motors" }
+    ],
+    "contactTitle": "Head Office & Dispatch",
+    "copyright": "Quantico Security Solutions (Pty) Ltd. All rights reserved."
+  },
+  "quoteModal": {
+    "title": "Request a Site Assessment & Quote",
+    "subtitle": "Share your property type and security requirements. Our Sandton technical desk responds promptly during business hours."
+  }
+}

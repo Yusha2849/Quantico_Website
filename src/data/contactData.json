@@ -1,0 +1,62 @@
+{
+  "seoTitle": "Contact Quantico Security | Request a Quote",
+  "metaDescription": "Contact Quantico Security Solutions in Sandton for a fast quote on CCTV, alarms, gate motors & access control. Call 010 412 0070 or WhatsApp 060 997 4683.",
+  "canonicalPath": "/contact",
+  "kicker": "Contact Our Technical Desk",
+  "h1": "Request a Quote or Book a Site Assessment",
+  "heroSubtitle": "Speak with our Sandton office on 010 412 0070, message us directly on WhatsApp, or complete the form below for a prompt, obligation-quotation.",
+  "heroImage": {
+    "src": "/src/assets/images/hero_commercial_cctv_1796995906922.jpg",
+    "alt": "Modern commercial building exterior in Sandton monitored by Quantico Security CCTV cameras"
+  },
+  "officeVisual": {
+    "src": "/src/assets/images/service_access_maglock_1796996345162.jpg",
+    "alt": "Secured corporate office entrance with biometric access control and magnetic door lock in Sandton",
+    "caption": "Sandton Technical & Dispatch Desk · Nelson Mandela Square Precinct"
+  },
+  "form": {
+    "heading": "Send Your Security Enquiry",
+    "subheading": "Tell us what needs installing or repairing and which suburb you are in. We respond promptly with next steps.",
+    "fields": {
+      "nameLabel": "Full Name",
+      "namePlaceholder": "e.g. Thabo Mokoena",
+      "phoneLabel": "Phone / Mobile Number",
+      "phonePlaceholder": "e.g. 082 555 0192",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "you@company.co.za",
+      "serviceLabel": "Service Needed",
+      "servicePlaceholder": "Select a service...",
+      "areaLabel": "Area / Suburb",
+      "areaPlaceholder": "e.g. Sandton, Bryanston, Centurion",
+      "messageLabel": "Project or Repair Details",
+      "messagePlaceholder": "Briefly describe whether this is a new installation or a repair, property type (home/business), and any specific requirements."
+    },
+    "serviceOptions": [
+      "CCTV Camera Systems",
+      "Alarm Systems",
+      "Access Control",
+      "Magnetic Door Locks",
+      "Electric Fencing",
+      "Intercoms",
+      "Gate Motors",
+      "Automated / Manual Boom Gates",
+      "Wi-Fi Access Points",
+      "TV & SoundBar Installations",
+      "Multiple Services / Full Site Assessment"
+    ],
+    "submitLabel": "Submit Quote Request",
+    "successTitle": "Quote Request Received",
+    "successMessage": "Thank you. Your enquiry has been prepared for our Sandton technical team. For immediate dispatch or urgent repairs, call 010 412 0070 or open WhatsApp directly below."
+  },
+  "channels": {
+    "heading": "Direct Contact Details",
+    "subheading": "Reach our office directly by telephone, WhatsApp, or email."
+  },
+  "map": {
+    "heading": "Sandton Head Office Location",
+    "addressTitle": "Quantico Security Solutions (Pty) Ltd",
+    "directionsLabel": "View Sandown West Tower, Sandton Coordinates",
+    "coordinatesText": "26.1076° S, 28.0545° E · Nelson Mandela Square Precinct",
+    "embedNote": "Maude Street, Sandown West Tower, 2nd Floor, Nelson Mandela Square, Sandton, 2196"
+  }
+}

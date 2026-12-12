@@ -1,0 +1,252 @@
+{
+  "seoTitle": "Security Installation & Repairs | Quantico Security",
+  "metaDescription": "Full electronic security installation & repairs: CCTV, alarms, access control, maglocks, electric fences, boom gates, Wi-Fi & TV mounting in Gauteng.",
+  "canonicalPath": "/services",
+  "kicker": "Installation, Upgrades & Repairs",
+  "h1": "Professional Security Installations & Repairs",
+  "heroSubtitle": "Comprehensive electronic security, perimeter automation, enterprise Wi-Fi, and AV mounting solutions for homes, complexes, and commercial sites across Johannesburg, Sandton, and Pretoria.",
+  "heroPrimaryCta": "Get a Quote",
+  "heroImage": {
+    "src": "/src/assets/images/hero_services_dome_1796995908128.jpg",
+    "alt": "High-definition white dome CCTV security camera mounted on a modern concrete building soffit"
+  },
+  "spotlightImage": {
+    "src": "/src/assets/images/mobile_cctv_monitoring_1796995907104.jpg",
+    "alt": "Homeowner viewing a live 4-camera CCTV feed on a smartphone outdoors at twilight"
+  },
+  "capabilityStrip": [
+    { "label": "HD & 4K Systems", "icon": "camera" },
+    { "label": "Remote Mobile Access", "icon": "smartphone" },
+    { "label": "Smart Detection Alerts", "icon": "bell" },
+    { "label": "Backup & Resilience", "icon": "batteryCharging" },
+    { "label": "Repairs & Maintenance", "icon": "wrench" }
+  ],
+  "spotlight": {
+    "eyebrow": "Smarter Security",
+    "heading": "Keep What Matters Most Safe and Secure",
+    "description": "Whether upgrading a legacy DVR to IP cameras, troubleshooting an electric fence fault, or outfitting a multi-door commercial office with biometric access control, our technical teams deliver clean, dependable results.",
+    "bullets": [
+      "Indoor & outdoor commercial-grade hardware",
+      "Remote live viewing & playback on iOS, Android, and desktop",
+      "Rapid fault-finding on existing third-party installations",
+      "Scalable layouts from single homes to multi-tenant estates",
+      "Ongoing preventive maintenance and battery replacements"
+    ],
+    "ctaLabel": "Book a Site Assessment"
+  },
+  "process": {
+    "eyebrow": "Our Process",
+    "heading": "Simple. Secure. Hassle-Free.",
+    "steps": [
+      {
+        "number": "01",
+        "title": "Consultation & Site Assessment",
+        "detail": "We inspect your perimeter, entry points, and cabling paths.",
+        "icon": "messageSquare"
+      },
+      {
+        "number": "02",
+        "title": "Custom Solution & Quote",
+        "detail": "Receive a clear, itemised proposal with hardware options.",
+        "icon": "clipboardList"
+      },
+      {
+        "number": "03",
+        "title": "Professional Installation",
+        "detail": "Neat conduit, weatherproof terminations, and full testing.",
+        "icon": "wrench"
+      },
+      {
+        "number": "04",
+        "title": "Handover & Ongoing Support",
+        "detail": "App setup, user training, and responsive repair callouts.",
+        "icon": "shieldCheck"
+      }
+    ]
+  },
+  "servicesCatalog": {
+    "eyebrow": "Complete Service Directory",
+    "heading": "All Electronic Security & Technical Services",
+    "subheading": "Filter by category or explore each service below. Every discipline covers both brand-new installations and expert repairs.",
+    "categories": [
+      { "id": "all", "label": "All Services (10)" },
+      { "id": "surveillance", "label": "Surveillance & Alarms" },
+      { "id": "access", "label": "Access & Perimeter" },
+      { "id": "connectivity", "label": "Wi-Fi & AV Mounting" }
+    ],
+    "items": [
+      {
+        "id": "cctv-camera-systems",
+        "number": "01",
+        "category": "surveillance",
+        "title": "CCTV Camera Systems",
+        "summary": "High-definition IP and analogue CCTV installations, NVR/DVR replacements, and camera fault repairs with mobile viewing.",
+        "installScope": "Turret, dome, bullet, and PTZ cameras with colour night vision and smart perimeter alerts.",
+        "repairScope": "Hard drive replacements, power supply diagnostics, water-damaged connectors, and app reconnection.",
+        "idealFor": "Homes, Complexes, Offices, Warehouses",
+        "icon": "camera",
+        "image": {
+          "src": "/src/assets/images/hero_services_dome_1796995908128.jpg",
+          "alt": "High-definition dome CCTV camera installation in Johannesburg and Sandton"
+        }
+      },
+      {
+        "id": "alarm-systems",
+        "number": "02",
+        "category": "surveillance",
+        "title": "Alarm Systems",
+        "summary": "Reliable wired and wireless intrusion detection systems with outdoor perimeter beams and armed-response compatibility.",
+        "installScope": "Control panels, keypads, indoor PIR sensors, outdoor beams, magnetic door contacts, and sirens.",
+        "repairScope": "False-alarm troubleshooting, battery replacements, zone reprogramming, and sensor upgrades.",
+        "idealFor": "Residences, Retail Stores, Offices",
+        "icon": "bell",
+        "image": {
+          "src": "/src/assets/images/service_alarm_panel_1796996344027.jpg",
+          "alt": "Smart intrusion alarm system keypad installed for a Gauteng home"
+        }
+      },
+      {
+        "id": "access-control",
+        "number": "03",
+        "category": "access",
+        "title": "Access Control",
+        "summary": "Controlled pedestrian and staff entry systems designed to restrict unauthorised access and maintain entry audit trails.",
+        "installScope": "Biometric fingerprint/facial terminals, RFID tag readers, PIN keypads, and networked controllers.",
+        "repairScope": "Controller replacement, reader recalibration, software resets, and power backup servicing.",
+        "idealFor": "Corporate Offices, Estates, Clinics",
+        "icon": "keyRound",
+        "image": {
+          "src": "/src/assets/images/service_access_maglock_1796996345162.jpg",
+          "alt": "Biometric and RFID access control terminal at a Sandton corporate entrance"
+        }
+      },
+      {
+        "id": "magnetic-door-locks",
+        "number": "04",
+        "category": "access",
+        "title": "Magnetic Door Locks",
+        "summary": "Heavy-duty electromagnetic locks (maglocks) and electric strikes fitted neatly to aluminium, glass, timber, and steel doors.",
+        "installScope": "280kg to 500kg holding-force maglocks, Z&L brackets, push-to-exit buttons, and emergency break-glass units.",
+        "repairScope": "Armature plate realignment, relay repairs, PSU battery changes, and door closer adjustments.",
+        "idealFor": "Commercial Entrances, Server Rooms, Receptions",
+        "icon": "lock",
+        "image": {
+          "src": "/src/assets/images/hero_commercial_cctv_1796995906922.jpg",
+          "alt": "Commercial glass entrance equipped with magnetic door locks and surveillance in Johannesburg"
+        }
+      },
+      {
+        "id": "electric-fencing",
+        "number": "05",
+        "category": "access",
+        "title": "Electric Fencing",
+        "summary": "Effective perimeter deterrence combining compliant wall-top energisers, multi-strand wiring, and gate contact integration.",
+        "installScope": "6-, 8-, and 10-line freestanding or wall-top fencing with lightning diverters and zone energisers.",
+        "repairScope": "Short-circuit and arcing fault tracing, broken insulator replacement, tensioning, and energiser repairs.",
+        "idealFor": "Perimeter Walls, Estates, Industrial Yards",
+        "icon": "zap",
+        "image": {
+          "src": "/src/assets/images/service_electric_fence_1796996347120.jpg",
+          "alt": "Wall-top electric fencing installation along a residential perimeter in Pretoria"
+        }
+      },
+      {
+        "id": "intercoms",
+        "number": "06",
+        "category": "access",
+        "title": "Intercoms",
+        "summary": "Clear audio, IP video, and GSM cellular intercom systems allowing secure visitor verification before opening gates.",
+        "installScope": "Single-home video kits, wireless GSM gate intercoms, and multi-unit estate/complex directories.",
+        "repairScope": "Handset replacements, microphone/speaker fixes, cable tracing, and SIM-based intercom setup.",
+        "idealFor": "Driveway Gates, Townhouse Complexes, Offices",
+        "icon": "phoneCall",
+        "image": {
+          "src": "/src/assets/images/mobile_cctv_monitoring_1796995907104.jpg",
+          "alt": "Smartphone video verification and remote intercom monitoring for gated properties"
+        }
+      },
+      {
+        "id": "gate-motors",
+        "number": "07",
+        "category": "access",
+        "title": "Gate Motors",
+        "summary": "High-speed sliding and swing driveway gate motors engineered for frequent daily cycles and load-shedding backup.",
+        "installScope": "New motor installations, rack welding/mounting, safety infrared beams, and anti-theft steel cages.",
+        "repairScope": "PCB controller repairs, battery replacements, limit switch calibration, and track/wheel alignment.",
+        "idealFor": "Private Homes, Complexes, Commercial Entrances",
+        "icon": "doorOpen",
+        "image": {
+          "src": "/src/assets/images/service_gate_intercom_1796996345150.jpg",
+          "alt": "Automated driveway sliding gate motor and intercom installation in Sandton"
+        }
+      },
+      {
+        "id": "boom-gates",
+        "number": "08",
+        "category": "access",
+        "title": "Automated / Manual Boom Gates",
+        "summary": "Heavy-duty vehicle barrier systems for controlled traffic flow at estate gates, office parks, and industrial yards.",
+        "installScope": "High-duty automated boom barriers with loop detectors, remote/access triggers, or lockable manual booms.",
+        "repairScope": "Boom pole replacements, spring tensioning, motor gearbox servicing, and vehicle loop repairs.",
+        "idealFor": "Office Parks, Complexes, Warehouses",
+        "icon": "shieldAlert",
+        "image": {
+          "src": "/src/assets/images/about_tech_team_1796996346680.jpg",
+          "alt": "Security technicians configuring automated access controllers for boom gates in Gauteng"
+        }
+      },
+      {
+        "id": "wifi-access-points",
+        "number": "09",
+        "category": "connectivity",
+        "title": "Wi-Fi Access Points",
+        "summary": "Structured Cat6 cabling and enterprise ceiling or outdoor Wi-Fi access points delivering stable, full-property coverage.",
+        "installScope": "Mesh & PoE ceiling access points, outdoor point-to-point bridges, network switches, and clean cabinets.",
+        "repairScope": "Dead-zone elimination, faulty patch cable termination, PoE injector fixes, and SSID optimisation.",
+        "idealFor": "Double-Storey Homes, Offices, Security Guardhouses",
+        "icon": "wifi",
+        "image": {
+          "src": "/src/assets/images/service_wifi_av_1796996346793.jpg",
+          "alt": "Ceiling-mounted enterprise Wi-Fi access point in a modern Johannesburg interior"
+        }
+      },
+      {
+        "id": "tv-soundbar-installations",
+        "number": "10",
+        "category": "connectivity",
+        "title": "TV & SoundBar Installations",
+        "summary": "Precision wall-mounting for flat-screen TVs and soundbars with concealed cable routing for clean residential and boardroom spaces.",
+        "installScope": "Fixed, tilt, or full-motion brackets on brick or drywall, laser levelling, soundbar brackets, and trunking.",
+        "repairScope": "Loose bracket reinforcement, cable concealment upgrades, and HDMI/optical re-termination.",
+        "idealFor": "Living Rooms, Patios, Boardrooms, Receptions",
+        "icon": "tv",
+        "image": {
+          "src": "/src/assets/images/hero_residential_dusk_1796995907762.jpg",
+          "alt": "Contemporary South African residence equipped with clean indoor AV mounting and home security"
+        }
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Which areas do Quantico Security Solutions cover for installations and repairs?",
+      "answer": "Our technical teams operate daily across Johannesburg, Sandton, Pretoria, Midrand, Centurion, Fourways, Randburg, Roodepoort, and surrounding Gauteng suburbs from our Sandton head office."
+    },
+    {
+      "question": "Do you repair existing CCTV, alarm, electric fence, or gate motor systems installed by another company?",
+      "answer": "Yes. We routinely diagnose and repair existing third-party installations, replacing only faulty components such as power supplies, batteries, cameras, energisers, or gate motor PCBs whenever the rest of the system is sound."
+    },
+    {
+      "question": "Can I view my CCTV cameras and control my alarm from my smartphone?",
+      "answer": "Yes. Modern NVR/DVR CCTV systems and smart alarm panels include secure mobile apps for iOS and Android. We configure remote viewing, motion alerts, and user permissions during handover."
+    },
+    {
+      "question": "Do your gate motors and alarm systems continue working during load-shedding?",
+      "answer": "Yes. We size battery backups for gate motors, alarm panels, magnetic door locks, and electric fence energisers to sustain operation through extended power outages, with high-capacity lithium or deep-cycle upgrades available."
+    },
+    {
+      "question": "How quickly can I get a quote for an installation or repair?",
+      "answer": "You can call 010 412 0070, WhatsApp 060 997 4683, or submit our online quote form. For standard repairs or upgrades we provide fast estimates, and for full installations we schedule a prompt on-site assessment."
+    }
+  ]
+}

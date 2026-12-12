@@ -1,0 +1,86 @@
+{
+  "seoTitle": "About Quantico Security | 10+ Years in Gauteng",
+  "metaDescription": "Over 10 years protecting Johannesburg, Sandton & Pretoria homes and businesses with trained technicians, transparent pricing & 5-star rated workmanship.",
+  "canonicalPath": "/about",
+  "kicker": "About Quantico Security Solutions",
+  "h1": "Over a Decade of Trusted Electronic Security Across Gauteng",
+  "heroSubtitle": "Based in Sandton, Quantico Security Solutions (Pty) Ltd delivers reliable electronic security installations, upgrades, and repairs backed by trained technical teams and honest, transparent pricing.",
+  "heroImage": {
+    "src": "/src/assets/images/about_tech_team_1796996346680.jpg",
+    "alt": "Quantico Security Solutions technical team configuring an NVR surveillance and network rack in Sandton"
+  },
+  "sections": {
+    "story": {
+      "eyebrow": "Our Background",
+      "heading": "Built on Practical Expertise and Neat Workmanship",
+      "image": {
+        "src": "/src/assets/images/about_tech_team_1796996346680.jpg",
+        "alt": "Trained security technicians inspecting structured network and CCTV hardware in a Sandton facility"
+      },
+      "paragraphs": [
+        "Quantico Security Solutions (Pty) Ltd was founded to solve a common frustration among South African property owners: finding an electronic security specialist who shows up on time, explains technical options in plain language, and leaves behind tidy, long-lasting installations.",
+        "With more than 10 years of hands-on field experience across Johannesburg, Sandton, Pretoria, and neighbouring suburbs, our teams have secured thousands of residential homes, townhouse complexes, corporate offices, and industrial premises.",
+        "Because we handle both new system installations and fault-finding repairs across CCTV, alarms, access control, electric fencing, gate automation, and connectivity, you deal with one accountable technical partner from initial site inspection through ongoing maintenance."
+      ]
+    },
+    "pillars": [
+      {
+        "title": "Trained Technical Teams",
+        "description": "Our installation and repair crews are experienced in modern IP surveillance, alarm integration, perimeter energisers, and automated access hardware.",
+        "icon": "users"
+      },
+      {
+        "title": "Transparent Pricing",
+        "description": "Every project begins with a clear, itemised quote outlining hardware specifications, cabling scope, and labour—with no surprise add-ons.",
+        "icon": "clipboardList"
+      },
+      {
+        "title": "Clean, Compliant Work",
+        "description": "We route cabling neatly in UV-resistant conduit, seal outdoor junctions against weather, and test battery backup thoroughly before handover.",
+        "icon": "checkCircle"
+      },
+      {
+        "title": "Repair-First Honesty",
+        "description": "If an existing gate motor, camera channel, or alarm panel can be reliably repaired instead of replaced, we tell you upfront.",
+        "icon": "wrench"
+      }
+    ],
+    "coverage": {
+      "eyebrow": "Gauteng Service Footprint",
+      "heading": "Local Dispatch Across Johannesburg, Sandton & Pretoria",
+      "description": "Operating from our Sandton head office at Nelson Mandela Square, our mobile technical units cover major residential and commercial nodes throughout Gauteng.",
+      "regions": [
+        {
+          "name": "Sandton & Northern Suburbs",
+          "areas": "Sandown, Morningside, Bryanston, Rivonia, Fourways, Sunninghill, Hyde Park, Lonehill",
+          "image": {
+            "src": "/src/assets/images/service_gate_intercom_1796996345150.jpg",
+            "alt": "Automated driveway gate and video intercom installation in Sandton Northern Suburbs"
+          }
+        },
+        {
+          "name": "Greater Johannesburg",
+          "areas": "Rosebank, Parktown, Randburg, Bedfordview, Edenvale, Roodepoort, Northcliff, Melrose",
+          "image": {
+            "src": "/src/assets/images/service_access_maglock_1796996345162.jpg",
+            "alt": "Commercial glass entrance biometric access control and magnetic door lock in Johannesburg"
+          }
+        },
+        {
+          "name": "Midrand, Centurion & Pretoria",
+          "areas": "Waterfall, Kyalami, Centurion, Waterkloof, Brooklyn, Menlyn, Lynnwood, Silver Lakes",
+          "image": {
+            "src": "/src/assets/images/service_electric_fence_1796996347120.jpg",
+            "alt": "Multi-strand perimeter electric security fence protecting a Pretoria residential estate"
+          }
+        }
+      ]
+    },
+    "credentials": {
+      "eyebrow": "Reputation & Recognition",
+      "heading": "Consistently Rated 5 Stars by Local Clients",
+      "description": "Our reputation has been earned one installation at a time—reflected in our 5.0 Google rating and Top-Ranked Pro recognition on Bark.",
+      "ctaLabel": "Request a Quote From Our Team"
+    }
+  }
+}

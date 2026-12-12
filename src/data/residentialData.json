@@ -1,0 +1,168 @@
+{
+  "seoTitle": "Residential Security Systems | Quantico Security",
+  "metaDescription": "Protect your home with CCTV cameras, smart alarms, electric fencing, gate automation & intercoms across Johannesburg, Sandton & Pretoria. quotes.",
+  "canonicalPath": "/residential",
+  "kicker": "Residential Security Solutions",
+  "h1": "Feel Safe at Home with Quantico",
+  "heroSubtitle": "Complete home electronic security combining reliable hardware, tidy installation, and load-shedding resilience for families across Johannesburg, Sandton, and Pretoria.",
+  "heroPrimaryCta": "Get a Quote",
+  "heroSecondaryCta": "View All Services",
+  "heroImage": {
+    "src": "/src/assets/images/hero_residential_dusk_1796995907762.jpg",
+    "alt": "Contemporary South African residence at dusk protected with perimeter lighting and a mounted dome CCTV camera"
+  },
+  "heroHighlights": [
+    { "label": "Mobile Alerts & Viewing", "icon": "shieldCheck" },
+    { "label": "Intrusion & Beam Alarms", "icon": "bell" },
+    { "label": "HD CCTV Surveillance", "icon": "camera" },
+    { "label": "Intercoms & Access", "icon": "keyRound" },
+    { "label": "Electric Perimeter Fence", "icon": "zap" }
+  ],
+  "sections": {
+    "trustStrip": [
+      {
+        "title": "Protect Your Family",
+        "detail": "Early perimeter detection, day and night.",
+        "icon": "shieldCheck"
+      },
+      {
+        "title": "Load-Shedding Ready",
+        "detail": "Long-life battery backup on gates and alarms.",
+        "icon": "batteryCharging"
+      },
+      {
+        "title": "Reliable Support",
+        "detail": "Direct phone and WhatsApp technical help.",
+        "icon": "headphones"
+      },
+      {
+        "title": "Trusted Local Experts",
+        "detail": "Johannesburg, Sandton & Pretoria specialists.",
+        "icon": "award"
+      }
+    ],
+    "solutionsIntro": {
+      "eyebrow": "Our Residential Solutions",
+      "heading": "Complete Home Security Tailored to Your Property",
+      "description": "Every home layout has distinct blind spots, entry points, and Wi-Fi requirements. Quantico Security Solutions designs, installs, and repairs integrated residential systems that keep your family protected without unsightly wiring.",
+      "ctaLabel": "Explore Full Service List"
+    },
+    "residentialSolutions": [
+      {
+        "id": "res-cctv",
+        "title": "CCTV Surveillance",
+        "summary": "Colour night-vision turret and bullet cameras connected to an NVR/DVR and your smartphone for live playback anywhere.",
+        "image": {
+          "src": "/src/assets/images/mobile_cctv_monitoring_1796995907104.jpg",
+          "alt": "Homeowner monitoring live residential CCTV camera feeds on a smartphone"
+        },
+        "highlights": [
+          "4MP to 4K outdoor weatherproof cameras",
+          "Line-crossing & motion alerts to your phone",
+          "Clean concealed cabling inside roof voids"
+        ],
+        "icon": "camera",
+        "accentLabel": "24/7 Visual Coverage"
+      },
+      {
+        "id": "res-alarms",
+        "title": "Alarm Systems",
+        "summary": "Pet-friendly indoor passives, outdoor dual-tech beams, and keypad panels compatible with local armed response.",
+        "image": {
+          "src": "/src/assets/images/service_alarm_panel_1796996344027.jpg",
+          "alt": "Modern residential alarm keypad panel being armed inside a Johannesburg home"
+        },
+        "highlights": [
+          "Outdoor perimeter beams before entry",
+          "Smartphone arming and zone notifications",
+          "Backup battery upgrade & panel repairs"
+        ],
+        "icon": "bell",
+        "accentLabel": "Early Warning"
+      },
+      {
+        "id": "res-fencing",
+        "title": "Electric Fencing",
+        "summary": "High-voltage energisers, rust-resistant wall brackets, and tensioned lines engineered to deter wall-jumping.",
+        "image": {
+          "src": "/src/assets/images/service_electric_fence_1796996347120.jpg",
+          "alt": "Compliant residential wall-top electric fencing protecting a family home perimeter"
+        },
+        "highlights": [
+          "New 6- to 10-strand wall-top installations",
+          "Fault finding on low voltage or false alarms",
+          "Gate contact and siren integration"
+        ],
+        "icon": "zap",
+        "accentLabel": "Perimeter Deterrence"
+      },
+      {
+        "id": "res-gates",
+        "title": "Gate Motors",
+        "summary": "Fast, quiet sliding and swing gate automation fitted with heavy-duty anti-theft brackets and battery backup.",
+        "image": {
+          "src": "/src/assets/images/service_gate_intercom_1796996345150.jpg",
+          "alt": "Automated residential sliding driveway gate motor with battery backup in Sandton"
+        },
+        "highlights": [
+          "Centurion & leading brand installations",
+          "Anti-tamper cages & beam safety sensors",
+          "Same-day motor & PCB board repairs"
+        ],
+        "icon": "doorOpen",
+        "accentLabel": "Controlled Entry"
+      },
+      {
+        "id": "res-intercoms",
+        "title": "Intercoms",
+        "summary": "Verify visitors at your driveway gate from inside your kitchen or via your mobile phone before opening.",
+        "image": {
+          "src": "/src/assets/images/hero_residential_dusk_1796995907762.jpg",
+          "alt": "Modern home entrance with smart gate intercom and perimeter security lighting"
+        },
+        "highlights": [
+          "Video intercom monitors with gate release",
+          "GSM cellular intercoms calling your phone",
+          "Repairs to damaged gate stations"
+        ],
+        "icon": "phoneCall",
+        "accentLabel": "Visitor Screening"
+      },
+      {
+        "id": "res-wifi",
+        "title": "Wi-Fi Access Points",
+        "summary": "Ceiling-mounted and outdoor enterprise Wi-Fi access points eliminating dead zones so cameras and alarms stay online.",
+        "image": {
+          "src": "/src/assets/images/service_wifi_av_1796996346793.jpg",
+          "alt": "Ceiling-mounted home Wi-Fi access point and flush wall-mounted TV installation"
+        },
+        "highlights": [
+          "Hardwired PoE access points across floors",
+          "Dedicated bandwidth for CCTV & smart homes",
+          "Clean rack & router cable management"
+        ],
+        "icon": "wifi",
+        "accentLabel": "Reliable Connectivity"
+      }
+    ],
+    "homeownerChecklist": {
+      "eyebrow": "Why Homeowners Choose Quantico",
+      "heading": "Installed Properly the First Time",
+      "description": "A security system is only as dependable as its installation quality. Our employed technicians use UV-rated cabling, waterproof junction boxes, and neat conduit routing on every residential job.",
+      "image": {
+        "src": "/src/assets/images/about_tech_team_1796996346680.jpg",
+        "alt": "Quantico Security technicians testing residential surveillance and network hardware"
+      },
+      "items": [
+        "Transparent itemised quotes before work starts",
+        "Full walkthrough of mobile viewing and alarm apps",
+        "Workmanship warranty on every new installation",
+        "Honest repair advice when existing hardware can be saved"
+      ]
+    },
+    "bottomCta": {
+      "heading": "Secure Your Home Today",
+      "subheading": "Book a residential security assessment in Johannesburg, Sandton, or Pretoria with zero obligation."
+    }
+  }
+}

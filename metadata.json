@@ -1,0 +1,6 @@
+{
+  "name": "Quantico Security Solutions",
+  "description": "Electronic security installation and repair specialists across Johannesburg, Sandton, Pretoria, and surrounding Gauteng areas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
