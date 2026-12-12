@@ -34,9 +34,9 @@
       "description": "Compliant multi-strand wall-top electric fences, fault tracing, Centurion sliding and swing gate motor installations, safety beams, and GSM video intercoms.",
       "metaNote": "Battery backup ready · Anti-theft brackets · Same-week callouts",
       "image": {
-        "src": "/src/assets/images/hero_perimeter_gate_fence_1797061367733.jpg",
-        "alt": "Contemporary property perimeter at dusk with automated sliding driveway gate, gate motor, intercom, and wall-top electric fencing",
-        "objectPosition": "object-[60%_center] md:object-center"
+        "src": "/src/assets/images/Gate_motor_repairs.jpeg",
+        "alt": "Quantico technician inspecting a sliding gate motor and video intercom panel at a residential estate entrance",
+        "objectPosition": "object-[42%_center] md:object-center"
       },
       "primaryCta": {
         "label": "Quote Gate & Fence Work",
@@ -57,9 +57,9 @@
       "description": "Networked biometric and RFID readers, heavy-duty electromagnetic door locks, ceiling PoE Wi-Fi access points, and flush commercial AV wall installations.",
       "metaNote": "Structured Cat6 cabling · Audit-trail access control",
       "image": {
-        "src": "/src/assets/images/hero_biometric_maglock_office_1797061367593.jpg",
-        "alt": "Modern corporate glass entrance equipped with an electromagnetic door lock and glowing biometric RFID reader",
-        "objectPosition": "object-[75%_center] md:object-center"
+        "src": "/src/assets/images/Biometric Access.jpeg",
+        "alt": "Quantico technicians installing a ceiling Wi-Fi access point beside a glass office doorway fitted with a biometric access terminal",
+        "objectPosition": "object-[48%_center] md:object-center"
       },
       "primaryCta": {
         "label": "Quote Access Control",

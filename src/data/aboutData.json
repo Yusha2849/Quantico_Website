@@ -33,8 +33,8 @@
       "description": "We route cabling neatly in UV-resistant conduit, seal outdoor junctions against weather, and tell you honestly when an existing gate motor, alarm, or camera can be repaired.",
       "metaNote": "Structured Cat6 patching · Workmanship warranty on installations",
       "image": {
-        "src": "/src/assets/images/hero_precision_wiring_rack_1797061367662.jpg",
-        "alt": "Structured Cat6 network cabling, PoE switch, NVR recorder, and neat PVC conduit installation in a commercial cabinet",
+        "src": "/src/assets/images/Electric_fencing.jpeg",
+        "alt": "Quantico technician routing UV-resistant conduit and sealing a weatherproof junction box beside an alarm panel",
         "objectPosition": "object-center"
       },
       "primaryCta": {
@@ -55,9 +55,9 @@
       "description": "Operating from Nelson Mandela Square in Sandton, our employed installation and repair technicians serve homes, townhouse complexes, and commercial offices across Gauteng.",
       "metaNote": "Trading Hours: Mon – Fri, 08:00 – 17:00",
       "image": {
-        "src": "/src/assets/images/hero_sandton_skyline_tech_1797061368414.jpg",
-        "alt": "Sunset view over Sandton commercial towers and northern suburbs monitored by a soffit-mounted IP dome CCTV camera",
-        "objectPosition": "object-[60%_center] md:object-center"
+        "src": "/src/assets/images/outdoor CCTV.jpeg",
+        "alt": "Commercial glass building entrance in Gauteng protected by a mounted outdoor bullet CCTV camera and biometric door access reader",
+        "objectPosition": "object-[52%_center] md:object-center"
       },
       "primaryCta": {
         "label": "Speak With Our Team",
