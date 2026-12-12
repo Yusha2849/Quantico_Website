@@ -2,14 +2,77 @@
   "seoTitle": "Security Installation & Repairs | Quantico Security",
   "metaDescription": "Full electronic security installation & repairs: CCTV, alarms, access control, maglocks, electric fences, boom gates, Wi-Fi & TV mounting in Gauteng.",
   "canonicalPath": "/services",
-  "kicker": "Installation, Upgrades & Repairs",
-  "h1": "Professional Security Installations & Repairs",
-  "heroSubtitle": "Comprehensive electronic security, perimeter automation, enterprise Wi-Fi, and AV mounting solutions for homes, complexes, and commercial sites across Johannesburg, Sandton, and Pretoria.",
-  "heroPrimaryCta": "Get a Quote",
-  "heroImage": {
-    "src": "/src/assets/images/hero_services_dome_1796995908128.jpg",
-    "alt": "High-definition white dome CCTV security camera mounted on a modern concrete building soffit"
-  },
+  "heroSlides": [
+    {
+      "id": "services-slide-cctv",
+      "kicker": "Installation, Upgrades & Repairs",
+      "headlinePrefix": "Professional Turnkey",
+      "headlineHighlight": "Electronic Security Solutions",
+      "description": "High-definition IP CCTV installations, NVR upgrades, smart intrusion alarms, and fast hardware diagnostics for Gauteng homes, estates, and commercial properties.",
+      "metaNote": "HD & 4K Systems · Mobile Viewing · Expert Repairs",
+      "image": {
+        "src": "/src/assets/images/hero_services_dome_1796995908128.jpg",
+        "alt": "High-definition white dome CCTV security camera mounted on a modern concrete building soffit",
+        "objectPosition": "object-[72%_center] md:object-center"
+      },
+      "primaryCta": {
+        "label": "Quote CCTV & Alarms",
+        "action": "quote",
+        "quoteService": "CCTV Camera Systems"
+      },
+      "secondaryCta": {
+        "label": "Browse All 10 Services",
+        "action": "scroll",
+        "targetId": "services-directory"
+      }
+    },
+    {
+      "id": "services-slide-perimeter",
+      "kicker": "Electric Fencing & Gate Automation",
+      "headlinePrefix": "Gate Motors, Intercoms",
+      "headlineHighlight": "& Electric Fencing",
+      "description": "Compliant multi-strand wall-top electric fences, fault tracing, Centurion sliding and swing gate motor installations, safety beams, and GSM video intercoms.",
+      "metaNote": "Battery backup ready · Anti-theft brackets · Same-week callouts",
+      "image": {
+        "src": "/src/assets/images/hero_perimeter_gate_fence_1797061367733.jpg",
+        "alt": "Contemporary property perimeter at dusk with automated sliding driveway gate, gate motor, intercom, and wall-top electric fencing",
+        "objectPosition": "object-[60%_center] md:object-center"
+      },
+      "primaryCta": {
+        "label": "Quote Gate & Fence Work",
+        "action": "quote",
+        "quoteService": "Gate Motors & Automated Gate Systems"
+      },
+      "secondaryCta": {
+        "label": "View Gate Motor Details",
+        "action": "scroll",
+        "targetId": "gate-motors"
+      }
+    },
+    {
+      "id": "services-slide-access",
+      "kicker": "Commercial Access & Infrastructure",
+      "headlinePrefix": "Biometric Access, Maglocks",
+      "headlineHighlight": "& Enterprise Wi-Fi",
+      "description": "Networked biometric and RFID readers, heavy-duty electromagnetic door locks, ceiling PoE Wi-Fi access points, and flush commercial AV wall installations.",
+      "metaNote": "Structured Cat6 cabling · Audit-trail access control",
+      "image": {
+        "src": "/src/assets/images/hero_biometric_maglock_office_1797061367593.jpg",
+        "alt": "Modern corporate glass entrance equipped with an electromagnetic door lock and glowing biometric RFID reader",
+        "objectPosition": "object-[75%_center] md:object-center"
+      },
+      "primaryCta": {
+        "label": "Quote Access Control",
+        "action": "quote",
+        "quoteService": "Access Control"
+      },
+      "secondaryCta": {
+        "label": "View Access & Maglocks",
+        "action": "scroll",
+        "targetId": "access-control"
+      }
+    }
+  ],
   "spotlightImage": {
     "src": "/src/assets/images/mobile_cctv_monitoring_1796995907104.jpg",
     "alt": "Homeowner viewing a live 4-camera CCTV feed on a smartphone outdoors at twilight"
@@ -116,7 +179,7 @@
         "idealFor": "Corporate Offices, Estates, Clinics",
         "icon": "keyRound",
         "image": {
-          "src": "/src/assets/images/service_access_maglock_1796996345162.jpg",
+          "src": "/src/assets/images/service_access_maglock_1796996345162.jpeg",
           "alt": "Biometric and RFID access control terminal at a Sandton corporate entrance"
         }
       },
@@ -169,10 +232,10 @@
         "id": "gate-motors",
         "number": "07",
         "category": "access",
-        "title": "Gate Motors",
-        "summary": "High-speed sliding and swing driveway gate motors engineered for frequent daily cycles and load-shedding backup.",
-        "installScope": "New motor installations, rack welding/mounting, safety infrared beams, and anti-theft steel cages.",
-        "repairScope": "PCB controller repairs, battery replacements, limit switch calibration, and track/wheel alignment.",
+        "title": "Gate Motors & Automated Gate Systems",
+        "summary": "Reliable installation, automation, preventive maintenance, and repair of sliding and swing gate motor systems engineered for daily cycles and load-shedding backup.",
+        "installScope": "New gate motor installations, automated gate systems, rack welding/mounting, safety infrared beams, and anti-theft steel cages.",
+        "repairScope": "Routine maintenance, PCB controller repairs, battery replacements, limit switch calibration, and track/wheel alignment.",
         "idealFor": "Private Homes, Complexes, Commercial Entrances",
         "icon": "doorOpen",
         "image": {

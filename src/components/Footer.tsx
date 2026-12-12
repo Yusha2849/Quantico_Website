@@ -1,4 +1,4 @@
-import { Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
+import { Clock, Mail, MapPin, MessageCircle, Phone } from 'lucide-react';
 import siteConfig from '../data/siteConfig.json';
 import { navigateTo } from '../utils/router';
 
@@ -17,14 +17,14 @@ export function Footer() {
                 e.preventDefault();
                 navigateTo('/');
               }}
-              className="inline-block bg-white rounded-lg px-3.5 py-2 shadow-sm"
+              className="inline-block bg-white rounded-xl px-4 py-2.5 shadow-sm"
               aria-label={siteConfig.companyName}
             >
               <img
                 src={siteConfig.logo.src}
                 alt={siteConfig.logo.alt}
                 loading="lazy"
-                className="h-12 w-auto object-contain"
+                className="h-16 sm:h-[72px] w-auto object-contain"
               />
             </a>
             <p className="text-sm leading-relaxed text-slate-300 max-w-sm">
@@ -117,7 +117,14 @@ export function Footer() {
                 className="flex items-center gap-2.5 text-slate-300 hover:text-[#14d0fa] transition-colors tabular-nums"
               >
                 <MessageCircle className="w-4 h-4 text-[#14d0fa] shrink-0" aria-hidden="true" />
-                <span>WhatsApp: {siteConfig.contact.whatsappDisplay}</span>
+                <span>WhatsApp Sales Department: {siteConfig.contact.whatsappDisplay}</span>
+              </a>
+              <a
+                href={siteConfig.contact.salesEmailHref}
+                className="flex items-center gap-2.5 text-slate-300 hover:text-[#14d0fa] transition-colors break-all"
+              >
+                <Mail className="w-4 h-4 text-[#14d0fa] shrink-0" aria-hidden="true" />
+                <span>Sales: {siteConfig.contact.salesEmail}</span>
               </a>
               <a
                 href={siteConfig.contact.emailHref}
@@ -126,6 +133,13 @@ export function Footer() {
                 <Mail className="w-4 h-4 text-[#14d0fa] shrink-0" aria-hidden="true" />
                 <span>{siteConfig.contact.email}</span>
               </a>
+              <div className="flex items-start gap-2.5 text-white pt-1">
+                <Clock className="w-4 h-4 text-[#14d0fa] shrink-0 mt-0.5" aria-hidden="true" />
+                <div className="text-xs leading-relaxed">
+                  <p className="font-semibold text-white">Trading Hours</p>
+                  <p className="text-slate-200 tabular-nums">{siteConfig.contact.hoursSummary}</p>
+                </div>
+              </div>
               <div className="flex items-start gap-2.5 text-slate-300 pt-1">
                 <MapPin className="w-4 h-4 text-[#14d0fa] shrink-0 mt-0.5" aria-hidden="true" />
                 <address className="not-italic text-xs leading-relaxed text-slate-300">

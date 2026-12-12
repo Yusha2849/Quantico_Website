@@ -6,7 +6,7 @@ interface SEOHeadProps {
   title: string;
   description: string;
   canonicalPath: string;
-  schemaType?: 'localBusiness' | 'services' | 'residential' | 'about';
+  schemaType?: 'localBusiness' | 'services' | 'about';
 }
 
 function upsertMeta(selector: string, attrName: 'name' | 'property', attrValue: string, content: string) {
@@ -69,14 +69,8 @@ export function SEOHead({ title, description, canonicalPath, schemaType = 'local
         {
           '@type': 'OpeningHoursSpecification',
           dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
-          opens: '07:30',
-          closes: '17:30',
-        },
-        {
-          '@type': 'OpeningHoursSpecification',
-          dayOfWeek: 'Saturday',
-          opens: '08:30',
-          closes: '13:30',
+          opens: '08:00',
+          closes: '17:00',
         },
       ],
       aggregateRating: {
@@ -88,13 +82,10 @@ export function SEOHead({ title, description, canonicalPath, schemaType = 'local
 
     const graph: Record<string, unknown>[] = [localBusinessSchema];
 
-    if (schemaType === 'services' || schemaType === 'residential') {
+    if (schemaType === 'services') {
       graph.push({
         '@type': 'Service',
-        serviceType:
-          schemaType === 'residential'
-            ? 'Residential Electronic Security Installation & Repair'
-            : 'Electronic Security Installation & Repair',
+        serviceType: 'Electronic Security Installation & Repair',
         provider: { '@id': `${siteConfig.domain}/#organization` },
         areaServed: siteConfig.serviceAreas,
         hasOfferCatalog: {

@@ -2,13 +2,75 @@
   "seoTitle": "About Quantico Security | 10+ Years in Gauteng",
   "metaDescription": "Over 10 years protecting Johannesburg, Sandton & Pretoria homes and businesses with trained technicians, transparent pricing & 5-star rated workmanship.",
   "canonicalPath": "/about",
-  "kicker": "About Quantico Security Solutions",
-  "h1": "Over a Decade of Trusted Electronic Security Across Gauteng",
-  "heroSubtitle": "Based in Sandton, Quantico Security Solutions (Pty) Ltd delivers reliable electronic security installations, upgrades, and repairs backed by trained technical teams and honest, transparent pricing.",
-  "heroImage": {
-    "src": "/src/assets/images/about_tech_team_1796996346680.jpg",
-    "alt": "Quantico Security Solutions technical team configuring an NVR surveillance and network rack in Sandton"
-  },
+  "heroSlides": [
+    {
+      "id": "about-slide-experience",
+      "kicker": "About Quantico Security Solutions",
+      "headlinePrefix": "Over a Decade of Trusted",
+      "headlineHighlight": "Electronic Security",
+      "description": "Based in Sandton, Quantico Security Solutions (Pty) Ltd delivers reliable electronic security installations, upgrades, and repairs backed by trained technical teams and itemised pricing.",
+      "metaNote": "10+ Years Experience · 5.0 Google Rating · Bark Top-Ranked Pro",
+      "image": {
+        "src": "/src/assets/images/about_tech_team_1796996346680.jpg",
+        "alt": "Quantico Security Solutions technical team configuring an NVR surveillance and network rack in Sandton",
+        "objectPosition": "object-center"
+      },
+      "primaryCta": {
+        "label": "Request a Quote",
+        "action": "quote"
+      },
+      "secondaryCta": {
+        "label": "Explore Our Services",
+        "action": "navigate",
+        "href": "/services"
+      }
+    },
+    {
+      "id": "about-slide-workmanship",
+      "kicker": "Neat Cabling & Hardware Honesty",
+      "headlinePrefix": "Built Cleanly With",
+      "headlineHighlight": "Repair-First Honesty",
+      "description": "We route cabling neatly in UV-resistant conduit, seal outdoor junctions against weather, and tell you honestly when an existing gate motor, alarm, or camera can be repaired.",
+      "metaNote": "Structured Cat6 patching · Workmanship warranty on installations",
+      "image": {
+        "src": "/src/assets/images/hero_precision_wiring_rack_1797061367662.jpg",
+        "alt": "Structured Cat6 network cabling, PoE switch, NVR recorder, and neat PVC conduit installation in a commercial cabinet",
+        "objectPosition": "object-center"
+      },
+      "primaryCta": {
+        "label": "Book a Site Assessment",
+        "action": "quote"
+      },
+      "secondaryCta": {
+        "label": "Contact Our Office",
+        "action": "navigate",
+        "href": "/contact"
+      }
+    },
+    {
+      "id": "about-slide-gauteng",
+      "kicker": "Sandton · Johannesburg · Pretoria",
+      "headlinePrefix": "Local Gauteng Specialists",
+      "headlineHighlight": "From Sandton to Pretoria",
+      "description": "Operating from Nelson Mandela Square in Sandton, our employed installation and repair technicians serve homes, townhouse complexes, and commercial offices across Gauteng.",
+      "metaNote": "Trading Hours: Mon – Fri, 08:00 – 17:00",
+      "image": {
+        "src": "/src/assets/images/hero_sandton_skyline_tech_1797061368414.jpg",
+        "alt": "Sunset view over Sandton commercial towers and northern suburbs monitored by a soffit-mounted IP dome CCTV camera",
+        "objectPosition": "object-[60%_center] md:object-center"
+      },
+      "primaryCta": {
+        "label": "Speak With Our Team",
+        "action": "navigate",
+        "href": "/contact"
+      },
+      "secondaryCta": {
+        "label": "View All Services",
+        "action": "navigate",
+        "href": "/services"
+      }
+    }
+  ],
   "sections": {
     "story": {
       "eyebrow": "Our Background",
@@ -47,8 +109,8 @@
     ],
     "coverage": {
       "eyebrow": "Gauteng Service Footprint",
-      "heading": "Local Dispatch Across Johannesburg, Sandton & Pretoria",
-      "description": "Operating from our Sandton head office at Nelson Mandela Square, our mobile technical units cover major residential and commercial nodes throughout Gauteng.",
+      "heading": "Installation & Repair Teams Across Johannesburg, Sandton & Pretoria",
+      "description": "Operating from our Sandton head office at Nelson Mandela Square, our mobile technical teams cover major residential and commercial nodes throughout Gauteng.",
       "regions": [
         {
           "name": "Sandton & Northern Suburbs",
@@ -62,7 +124,7 @@
           "name": "Greater Johannesburg",
           "areas": "Rosebank, Parktown, Randburg, Bedfordview, Edenvale, Roodepoort, Northcliff, Melrose",
           "image": {
-            "src": "/src/assets/images/service_access_maglock_1796996345162.jpg",
+            "src": "/src/assets/images/service_access_maglock_1796996345162.jpeg",
             "alt": "Commercial glass entrance biometric access control and magnetic door lock in Johannesburg"
           }
         },

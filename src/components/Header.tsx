@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { ChevronRight, MapPin, Menu, MessageCircle, Phone, X } from 'lucide-react';
+import { ChevronRight, Clock, MapPin, Menu, MessageCircle, Phone, X } from 'lucide-react';
 import siteConfig from '../data/siteConfig.json';
 import { AppRoute, navigateTo } from '../utils/router';
 
@@ -20,10 +20,17 @@ export function Header({ currentRoute, onOpenQuoteModal }: HeaderProps) {
     <>
       {/* Slim Top Utility Bar */}
       <div className="bg-[#051836] text-slate-200 border-b border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-9 flex items-center justify-between gap-4 text-xs">
-          <div className="flex items-center gap-2 text-slate-300 truncate">
-            <MapPin className="w-3.5 h-3.5 text-[#14d0fa] shrink-0" aria-hidden="true" />
-            <span className="truncate">{siteConfig.utilityBar.regionsText}</span>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-xs">
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-slate-300">
+            <div className="flex items-center gap-1.5">
+              <MapPin className="w-3.5 h-3.5 text-[#14d0fa] shrink-0" aria-hidden="true" />
+              <span>{siteConfig.utilityBar.regionsText}</span>
+            </div>
+            <span className="hidden md:inline text-white/25" aria-hidden="true">|</span>
+            <div className="flex items-center gap-1.5 text-white font-semibold tabular-nums">
+              <Clock className="w-3.5 h-3.5 text-[#14d0fa] shrink-0" aria-hidden="true" />
+              <span>Trading Hours: {siteConfig.contact.hoursSummary}</span>
+            </div>
           </div>
 
           <div className="flex items-center gap-4 sm:gap-5 shrink-0">
@@ -34,7 +41,7 @@ export function Header({ currentRoute, onOpenQuoteModal }: HeaderProps) {
               className="hidden sm:inline-flex items-center gap-1.5 text-slate-300 hover:text-[#14d0fa] transition-colors tabular-nums whitespace-nowrap"
             >
               <MessageCircle className="w-3.5 h-3.5 text-[#14d0fa]" aria-hidden="true" />
-              <span>WhatsApp: {siteConfig.contact.whatsappDisplay}</span>
+              <span>WhatsApp Sales Department: {siteConfig.contact.whatsappDisplay}</span>
             </a>
 
             <span className="hidden sm:inline text-white/25" aria-hidden="true">|</span>
@@ -52,8 +59,8 @@ export function Header({ currentRoute, onOpenQuoteModal }: HeaderProps) {
 
       {/* Main Navigation Header */}
       <header className="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-xs">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex items-center justify-between gap-6">
-          {/* Zone 1: Prominent Brand Logo */}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-between gap-4 xl:gap-8">
+          {/* Zone 1: Prominent Eye-Catching Brand Logo */}
           <a
             href="/"
             onClick={(e) => {
@@ -66,12 +73,12 @@ export function Header({ currentRoute, onOpenQuoteModal }: HeaderProps) {
             <img
               src={siteConfig.logo.src}
               alt={siteConfig.logo.alt}
-              className="h-14 sm:h-[68px] lg:h-[76px] w-auto max-w-none object-contain"
+              className="h-14 sm:h-20 lg:h-[84px] xl:h-24 w-auto object-contain shrink-0"
             />
           </a>
 
           {/* Zone 2: Clean Navigation Links */}
-          <nav aria-label="Primary Navigation" className="hidden lg:flex items-center gap-8">
+          <nav aria-label="Primary Navigation" className="hidden lg:flex items-center lg:gap-6 xl:gap-8">
             {siteConfig.navigation.map((item) => {
               const isActive = currentRoute === item.path;
               return (
@@ -175,6 +182,10 @@ export function Header({ currentRoute, onOpenQuoteModal }: HeaderProps) {
             </nav>
 
             <div className="pt-3 border-t border-slate-200 flex flex-col gap-2.5">
+              <div className="flex items-center justify-center gap-2 px-3 py-2 rounded-lg bg-[#f4f8fc] text-xs font-semibold text-[#082452] tabular-nums">
+                <Clock className="w-4 h-4 text-[#0e4da4] shrink-0" aria-hidden="true" />
+                <span>Trading Hours: {siteConfig.contact.hoursSummary}</span>
+              </div>
               <a
                 href={siteConfig.contact.whatsappHref}
                 target="_blank"
@@ -182,7 +193,7 @@ export function Header({ currentRoute, onOpenQuoteModal }: HeaderProps) {
                 className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg border border-slate-200 text-sm font-semibold text-[#082452] hover:bg-slate-50"
               >
                 <MessageCircle className="w-4 h-4 text-[#0e4da4]" aria-hidden="true" />
-                <span className="tabular-nums">WhatsApp: {siteConfig.contact.whatsappDisplay}</span>
+                <span className="tabular-nums">WhatsApp Sales Department: {siteConfig.contact.whatsappDisplay}</span>
               </a>
               <button
                 type="button"

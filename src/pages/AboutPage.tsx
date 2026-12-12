@@ -1,6 +1,6 @@
 import { ArrowRight, MapPin } from 'lucide-react';
 import aboutData from '../data/aboutData.json';
-import siteConfig from '../data/siteConfig.json';
+import { HeroSlide, PageHeroCarousel } from '../components/PageHeroCarousel';
 import { SEOHead } from '../components/SEOHead';
 import { ServiceIcon } from '../components/ServiceIcon';
 
@@ -18,43 +18,12 @@ export function AboutPage({ onOpenQuoteModal }: AboutPageProps) {
         schemaType="about"
       />
 
-      {/* 1. About Visual Hero Banner */}
-      <section className="relative overflow-hidden bg-[#051836] text-white min-h-[400px] lg:min-h-[440px] flex items-center">
-        <img
-          src={aboutData.heroImage.src}
-          alt={aboutData.heroImage.alt}
-          referrerPolicy="no-referrer"
-          className="absolute inset-0 w-full h-full object-cover object-center"
-        />
-        <div
-          className="absolute inset-0 bg-gradient-to-r from-[#051836]/95 via-[#082452]/85 to-[#082452]/35"
-          aria-hidden="true"
-        />
-
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20 w-full">
-          <div className="max-w-3xl space-y-5">
-            <div className="flex items-center gap-3">
-              <span className="w-8 h-0.5 bg-[#14d0fa]" aria-hidden="true" />
-              <p className="text-xs sm:text-sm font-bold tracking-wider uppercase text-[#14d0fa]">
-                {aboutData.kicker}
-              </p>
-            </div>
-            <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.08] text-balance">
-              {aboutData.h1}
-            </h1>
-            <p className="text-base sm:text-lg text-slate-100 leading-relaxed">
-              {aboutData.heroSubtitle}
-            </p>
-            <div className="flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-medium text-[#14d0fa] pt-1">
-              <span>{siteConfig.credentials.yearsExperience}</span>
-              <span aria-hidden="true" className="text-white/40">·</span>
-              <span>{siteConfig.credentials.googleRating}</span>
-              <span aria-hidden="true" className="text-white/40">·</span>
-              <span>{siteConfig.credentials.barkStatus}</span>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* 1. Full-Width 3-Slide About Hero Carousel */}
+      <PageHeroCarousel
+        slides={aboutData.heroSlides as HeroSlide[]}
+        ariaLabel="About Quantico Security Solutions"
+        onOpenQuoteModal={onOpenQuoteModal}
+      />
 
       {/* 2. Company Story Split with Team Photograph + Core Value Pillars */}
       <section className="bg-white py-16 lg:py-20">

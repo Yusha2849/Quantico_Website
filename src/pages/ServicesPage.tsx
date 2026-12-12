@@ -1,6 +1,7 @@
 import { useState } from 'react';
-import { ArrowRight, CheckCircle2, ChevronDown, ShieldCheck } from 'lucide-react';
+import { ArrowRight, CheckCircle2, ChevronDown } from 'lucide-react';
 import servicesData from '../data/servicesData.json';
+import { HeroSlide, PageHeroCarousel } from '../components/PageHeroCarousel';
 import { SEOHead } from '../components/SEOHead';
 import { ServiceIcon } from '../components/ServiceIcon';
 
@@ -17,8 +18,6 @@ export function ServicesPage({ onOpenQuoteModal }: ServicesPageProps) {
       ? servicesData.servicesCatalog.items
       : servicesData.servicesCatalog.items.filter((svc) => svc.category === activeCategory);
 
-  const headlineParts = servicesData.h1.split('Installations & Repairs');
-
   return (
     <>
       <SEOHead
@@ -28,57 +27,12 @@ export function ServicesPage({ onOpenQuoteModal }: ServicesPageProps) {
         schemaType="services"
       />
 
-      {/* 1. Services Photorealistic Hero */}
-      <section className="relative overflow-hidden bg-[#051836] text-white min-h-[460px] lg:min-h-[520px] flex items-center">
-        <img
-          src={servicesData.heroImage.src}
-          alt={servicesData.heroImage.alt}
-          referrerPolicy="no-referrer"
-          className="absolute inset-0 w-full h-full object-cover object-center"
-        />
-        <div
-          className="absolute inset-0 bg-gradient-to-r from-[#051836]/95 via-[#082452]/85 to-[#082452]/25"
-          aria-hidden="true"
-        />
-
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20 w-full">
-          <div className="max-w-2xl space-y-5">
-            <div className="flex items-center gap-3">
-              <span className="w-8 h-0.5 bg-[#14d0fa]" aria-hidden="true" />
-              <p className="text-xs sm:text-sm font-bold tracking-wider uppercase text-[#14d0fa]">
-                {servicesData.kicker}
-              </p>
-            </div>
-            <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight leading-[1.08] text-balance">
-              {headlineParts.length > 1 ? (
-                <>
-                  {headlineParts[0]}
-                  <span className="text-[#14d0fa]">Installations & Repairs</span>
-                </>
-              ) : (
-                servicesData.h1
-              )}
-            </h1>
-            <p className="text-base sm:text-lg text-slate-100 leading-relaxed">
-              {servicesData.heroSubtitle}
-            </p>
-            <div className="flex flex-wrap items-center gap-5 pt-2">
-              <button
-                type="button"
-                onClick={() => onOpenQuoteModal()}
-                className="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-[#00b8e6] hover:bg-[#14d0fa] text-[#051836] font-bold text-sm transition-colors cursor-pointer"
-              >
-                <span>{servicesData.heroPrimaryCta}</span>
-                <ArrowRight className="w-4 h-4" aria-hidden="true" />
-              </button>
-              <div className="flex items-center gap-2 text-sm text-slate-100 font-medium">
-                <ShieldCheck className="w-5 h-5 text-[#14d0fa]" aria-hidden="true" />
-                <span>Expert Installation & Support</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* 1. Full-Width 3-Slide Services Hero Carousel */}
+      <PageHeroCarousel
+        slides={servicesData.heroSlides as HeroSlide[]}
+        ariaLabel="Quantico Security Solutions electronic security services"
+        onOpenQuoteModal={onOpenQuoteModal}
+      />
 
       {/* 2. 5-Column Capability Strip */}
       <section className="bg-white border-b border-slate-200">
@@ -180,7 +134,7 @@ export function ServicesPage({ onOpenQuoteModal }: ServicesPageProps) {
       </section>
 
       {/* 5. Complete 10-Service Visual Directory */}
-      <section className="bg-white py-16 lg:py-20">
+      <section id="services-directory" className="scroll-mt-24 bg-white py-16 lg:py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
             <div className="max-w-2xl space-y-2">

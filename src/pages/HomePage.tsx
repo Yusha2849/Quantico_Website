@@ -1,6 +1,7 @@
-import { ArrowRight, CheckCircle2, ChevronRight, MapPin, Phone, Star } from 'lucide-react';
+import { ArrowRight, CheckCircle2, MapPin, Phone, Star } from 'lucide-react';
 import homeData from '../data/homeData.json';
 import siteConfig from '../data/siteConfig.json';
+import { HeroSlide, PageHeroCarousel } from '../components/PageHeroCarousel';
 import { SEOHead } from '../components/SEOHead';
 import { ServiceIcon } from '../components/ServiceIcon';
 import { navigateTo } from '../utils/router';
@@ -10,7 +11,6 @@ interface HomePageProps {
 }
 
 export function HomePage({ onOpenQuoteModal }: HomePageProps) {
-  const headlineParts = homeData.h1.split('Matters Most.');
   const headingParts = homeData.sections.coreCategories.heading.split('Security Solutions');
 
   return (
@@ -22,105 +22,12 @@ export function HomePage({ onOpenQuoteModal }: HomePageProps) {
         schemaType="localBusiness"
       />
 
-      {/* 1. Photorealistic Full-Bleed Architectural Hero */}
-      <section className="relative overflow-hidden bg-[#051836] text-white min-h-[520px] lg:min-h-[580px] flex items-center">
-        <img
-          src={homeData.heroImage.src}
-          alt={homeData.heroImage.alt}
-          referrerPolicy="no-referrer"
-          className="absolute inset-0 w-full h-full object-cover object-center"
-        />
-
-        <div
-          className="absolute inset-0 bg-gradient-to-r from-[#051836]/95 via-[#082452]/82 to-[#082452]/20"
-          aria-hidden="true"
-        />
-        <div
-          className="absolute inset-0 bg-gradient-to-t from-[#051836]/75 via-transparent to-[#051836]/25"
-          aria-hidden="true"
-        />
-
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 lg:py-20 w-full">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-end">
-            {/* Left Copy & CTAs */}
-            <div className="lg:col-span-7 space-y-6">
-              <div className="flex items-center gap-3">
-                <span className="w-8 h-0.5 bg-[#14d0fa]" aria-hidden="true" />
-                <p className="text-xs sm:text-sm font-bold tracking-wider uppercase text-slate-100">
-                  {homeData.kicker}
-                </p>
-              </div>
-
-              <h1 className="text-4xl sm:text-5xl lg:text-[3.75rem] font-extrabold tracking-tight leading-[1.06] text-balance">
-                {headlineParts.length > 1 ? (
-                  <>
-                    {headlineParts[0]}
-                    <span className="text-[#14d0fa]">Matters Most.</span>
-                  </>
-                ) : (
-                  homeData.h1
-                )}
-              </h1>
-
-              <p className="text-base sm:text-lg text-slate-100 leading-relaxed max-w-xl">
-                {homeData.heroSubtitle}
-              </p>
-
-              <div className="flex flex-wrap items-center gap-4 pt-1">
-                <button
-                  type="button"
-                  onClick={() => onOpenQuoteModal()}
-                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-[#0e4da4] hover:bg-[#1363c6] text-white font-bold text-sm shadow-lg transition-colors cursor-pointer whitespace-nowrap shrink-0"
-                >
-                  <span>{homeData.heroPrimaryCta}</span>
-                  <ChevronRight className="w-4 h-4" aria-hidden="true" />
-                </button>
-
-                <button
-                  type="button"
-                  onClick={() => navigateTo('/services')}
-                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg border border-white/55 bg-[#051836]/50 hover:bg-[#051836]/80 text-white font-semibold text-sm backdrop-blur-xs transition-colors cursor-pointer whitespace-nowrap shrink-0"
-                >
-                  <span>{homeData.heroSecondaryCta}</span>
-                  <ChevronRight className="w-4 h-4" aria-hidden="true" />
-                </button>
-              </div>
-
-              <div className="pt-2 flex items-center gap-4 max-w-md">
-                <span className="hidden sm:block flex-1 h-px bg-[#14d0fa]/45" aria-hidden="true" />
-                <p className="text-xs sm:text-sm font-medium text-slate-200 whitespace-nowrap">
-                  {homeData.heroSectors.join(' · ')}
-                </p>
-                <span className="hidden sm:block flex-1 h-px bg-[#14d0fa]/45" aria-hidden="true" />
-              </div>
-            </div>
-
-            {/* Bottom-Right Overlay Card */}
-            <div className="lg:col-span-5 flex lg:justify-end">
-              <div className="w-full max-w-md rounded-xl bg-[#051836]/85 backdrop-blur-md border border-white/15 p-5 sm:p-6 shadow-2xl">
-                <p className="text-xs sm:text-sm font-extrabold tracking-wider uppercase text-white mb-4">
-                  {homeData.heroPanel.titlePrefix}{' '}
-                  <span className="text-[#14d0fa]">{homeData.heroPanel.titleHighlight}</span>
-                </p>
-
-                <div className="grid grid-cols-3 divide-x divide-white/20">
-                  {homeData.heroPanel.items.map((item) => (
-                    <div
-                      key={item.label}
-                      className="flex flex-col items-center text-center gap-2 px-2 first:pl-0 last:pr-0"
-                    >
-                      <ServiceIcon name={item.icon} className="w-6 h-6 text-white" />
-                      <span className="text-[11px] font-bold uppercase tracking-wide text-slate-100 leading-tight">
-                        {item.label}
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
+      {/* 1. Full-Width 3-Slide Hero Carousel */}
+      <PageHeroCarousel
+        slides={homeData.heroSlides as HeroSlide[]}
+        ariaLabel="Quantico Security Solutions featured services"
+        onOpenQuoteModal={onOpenQuoteModal}
+      />
 
       {/* 2. 4-Column Trust Bar Directly Below Hero */}
       <section className="bg-white border-b border-slate-200 shadow-xs">
@@ -243,36 +150,70 @@ export function HomePage({ onOpenQuoteModal }: HomePageProps) {
         </div>
       </section>
 
-      {/* 4. Trust Signals Strip */}
+      {/* 4. Verified Track Record & Full-Width Camera Installation Showcase */}
       <section className="bg-white py-16 lg:py-20 border-y border-slate-200">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-            <div className="lg:col-span-5 space-y-3">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end">
+            <div className="lg:col-span-6 space-y-3">
               <p className="text-xs font-bold tracking-wider uppercase text-[#0e4da4]">
                 {homeData.sections.trustSignals.eyebrow}
               </p>
-              <h2 className="text-3xl font-extrabold text-[#082452] tracking-tight text-balance">
+              <h2 className="text-3xl sm:text-4xl font-extrabold text-[#082452] tracking-tight leading-tight text-balance">
                 {homeData.sections.trustSignals.heading}
               </h2>
-              <p className="text-base text-slate-600 leading-relaxed">
+              <h3 className="text-base sm:text-lg font-semibold text-[#0e4da4] leading-snug">
                 {homeData.sections.trustSignals.subheading}
-              </p>
+              </h3>
             </div>
 
-            <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
-              {homeData.sections.trustSignals.metrics.map((metric) => (
-                <div
-                  key={metric.label}
-                  className="rounded-xl border border-slate-200 bg-[#f4f8fc] p-5 space-y-1.5"
-                >
-                  <p className="text-2xl sm:text-3xl font-extrabold text-[#0e4da4] tabular-nums">
-                    {metric.value}
+            <div className="lg:col-span-6 space-y-4">
+              <div className="space-y-3">
+                {homeData.sections.trustSignals.paragraphs.map((paragraph) => (
+                  <p key={paragraph} className="text-sm sm:text-base text-slate-600 leading-relaxed">
+                    {paragraph}
                   </p>
-                  <p className="text-sm font-bold text-[#082452]">{metric.label}</p>
-                  <p className="text-xs text-slate-600 leading-relaxed">{metric.context}</p>
-                </div>
-              ))}
+                ))}
+              </div>
+
+              <div className="pt-1">
+                <button
+                  type="button"
+                  onClick={() => onOpenQuoteModal()}
+                  className="inline-flex items-center gap-2 px-6 py-3.5 rounded-lg bg-[#0e4da4] hover:bg-[#082452] text-white text-sm font-bold transition-colors cursor-pointer whitespace-nowrap shrink-0"
+                >
+                  <span>{homeData.sections.trustSignals.ctaLabel}</span>
+                  <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                </button>
+              </div>
             </div>
+          </div>
+
+          <figure className="w-full rounded-2xl overflow-hidden border border-slate-200 bg-[#f4f8fc] shadow-lg">
+            <img
+              src={homeData.sections.trustSignals.image.src}
+              alt={homeData.sections.trustSignals.image.alt}
+              loading="lazy"
+              referrerPolicy="no-referrer"
+              className="w-full h-auto object-cover"
+            />
+            <figcaption className="px-6 py-3.5 text-xs sm:text-sm text-slate-600 border-t border-slate-200 bg-white">
+              {homeData.sections.trustSignals.image.caption}
+            </figcaption>
+          </figure>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mt-10 pt-10 border-t border-slate-200">
+            {homeData.sections.trustSignals.metrics.map((metric) => (
+              <div
+                key={metric.label}
+                className="rounded-xl border border-slate-200 bg-[#f4f8fc] p-5 space-y-1.5"
+              >
+                <p className="text-2xl sm:text-3xl font-extrabold text-[#0e4da4] tabular-nums">
+                  {metric.value}
+                </p>
+                <p className="text-sm font-bold text-[#082452]">{metric.label}</p>
+                <p className="text-xs text-slate-600 leading-relaxed">{metric.context}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>

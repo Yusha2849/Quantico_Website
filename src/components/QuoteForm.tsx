@@ -26,12 +26,23 @@ interface FormErrors {
   area?: string;
 }
 
+function resolveServiceOption(input?: string): string {
+  if (!input) return '';
+  const options = contactData.form.serviceOptions;
+  if (options.includes(input)) return input;
+  const lower = input.toLowerCase();
+  const match = options.find(
+    (opt) => opt.toLowerCase().includes(lower) || lower.includes(opt.toLowerCase().split(' ')[0])
+  );
+  return match || input;
+}
+
 export function QuoteForm({ initialService = '', compact = false, onSuccess }: QuoteFormProps) {
   const [values, setValues] = useState<FormValues>({
     name: '',
     phone: '',
     email: '',
-    service: initialService || '',
+    service: resolveServiceOption(initialService),
     area: '',
     message: '',
   });
@@ -40,7 +51,7 @@ export function QuoteForm({ initialService = '', compact = false, onSuccess }: Q
 
   useEffect(() => {
     if (initialService) {
-      setValues((prev) => ({ ...prev, service: initialService }));
+      setValues((prev) => ({ ...prev, service: resolveServiceOption(initialService) }));
     }
   }, [initialService]);
 
@@ -113,14 +124,14 @@ export function QuoteForm({ initialService = '', compact = false, onSuccess }: Q
             className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-[#0e4da4] text-white text-sm font-semibold hover:bg-[#082452] transition-colors"
           >
             <MessageCircle className="w-4 h-4" aria-hidden="true" />
-            <span>Send Directly on WhatsApp</span>
+            <span>WhatsApp Sales Department</span>
           </a>
           <a
-            href={`mailto:${siteConfig.contact.email}?subject=${mailtoSubject}&body=${mailtoBody}`}
+            href={`mailto:${siteConfig.contact.salesEmail}?subject=${mailtoSubject}&body=${mailtoBody}`}
             className="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg border border-slate-300 bg-white text-slate-800 text-sm font-semibold hover:bg-slate-50 transition-colors"
           >
             <Mail className="w-4 h-4" aria-hidden="true" />
-            <span>Open in Email Client</span>
+            <span>Email Sales ({siteConfig.contact.salesEmail})</span>
           </a>
           <button
             type="button"

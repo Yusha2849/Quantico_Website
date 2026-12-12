@@ -2,25 +2,76 @@
   "seoTitle": "Quantico Security | CCTV & Alarms JHB, Sandton, PTA",
   "metaDescription": "Expert CCTV, alarms, electric fencing & gate motor installations in Johannesburg, Sandton & Pretoria. 10+ years experience. Request a quote today.",
   "canonicalPath": "/",
-  "kicker": "Smart Security. Professional Installation.",
-  "h1": "Protect What Matters Most.",
-  "heroSubtitle": "Reliable CCTV, alarm, access control and perimeter security solutions for homes and businesses across Johannesburg, Sandton, and Pretoria.",
-  "heroPrimaryCta": "Get a Quote",
-  "heroSecondaryCta": "Explore Our Services",
-  "heroSectors": ["Residential", "Commercial", "Retail"],
-  "heroImage": {
-    "src": "/src/assets/images/hero_commercial_cctv_1796995906922.jpg",
-    "alt": "Modern commercial and residential building at dusk monitored by a mounted CCTV security camera"
-  },
-  "heroPanel": {
-    "titlePrefix": "Security, Designed",
-    "titleHighlight": "Around You",
-    "items": [
-      { "label": "CCTV", "icon": "camera" },
-      { "label": "Access Control", "icon": "lock" },
-      { "label": "Alarms", "icon": "bell" }
-    ]
-  },
+  "heroSlides": [
+    {
+      "id": "home-slide-turnkey",
+      "kicker": "Smart Security · Professional Installation",
+      "headlinePrefix": "Protect What",
+      "headlineHighlight": "Matters Most.",
+      "description": "Reliable CCTV, alarm, access control and perimeter security solutions for homes and businesses across Johannesburg, Sandton and surrounding Gauteng areas.",
+      "metaNote": "Residential · Commercial · Body Corporates · Mon–Fri 08:00–17:00",
+      "image": {
+        "src": "/src/assets/images/hero_commercial_cctv_1796995906922.jpg",
+        "alt": "Modern commercial and residential property at dusk monitored by a mounted CCTV security camera",
+        "objectPosition": "object-[72%_center] md:object-center"
+      },
+      "primaryCta": {
+        "label": "Get a Quote",
+        "action": "quote"
+      },
+      "secondaryCta": {
+        "label": "Explore Our Services",
+        "action": "navigate",
+        "href": "/services"
+      }
+    },
+    {
+      "id": "home-slide-residential",
+      "kicker": "Homeowners & Residential Estates",
+      "headlinePrefix": "Intelligent Home Perimeter",
+      "headlineHighlight": "& Gate Protection",
+      "description": "Colour night-vision CCTV, pet-friendly outdoor beams, wall-top electric fencing, and battery-backed driveway gate motors engineered for load-shedding resilience.",
+      "metaNote": "Clean concealed cabling · Full mobile app handover",
+      "image": {
+        "src": "/src/assets/images/hero_residential_dusk_1796995907762.jpg",
+        "alt": "Modern South African home at dusk secured with exterior dome CCTV and perimeter lighting",
+        "objectPosition": "object-[65%_center] md:object-center"
+      },
+      "primaryCta": {
+        "label": "Request a Home Quote",
+        "action": "quote",
+        "quoteService": "CCTV Camera Systems"
+      },
+      "secondaryCta": {
+        "label": "View CCTV & Alarms",
+        "action": "navigate",
+        "href": "/services#cctv-camera-systems"
+      }
+    },
+    {
+      "id": "home-slide-commercial",
+      "kicker": "Office Parks, Retail & Complexes",
+      "headlinePrefix": "Commercial Access Control",
+      "headlineHighlight": "& Boom Gate Systems",
+      "description": "Biometric staff terminals, heavy-duty magnetic door locks, high-duty automated boom gates, and enterprise Wi-Fi access points installed cleanly for Gauteng sites.",
+      "metaNote": "10+ Years Experience · 5.0 Google Rating · Sandton Based",
+      "image": {
+        "src": "/src/assets/images/hero_commercial_boom_gate_1797061368214.jpg",
+        "alt": "Modern Sandton commercial office park vehicle entrance with automated boom gate, RFID reader, and bullet CCTV cameras",
+        "objectPosition": "object-[65%_center] md:object-center"
+      },
+      "primaryCta": {
+        "label": "Book a Site Assessment",
+        "action": "quote",
+        "quoteService": "Automated / Manual Boom Gates"
+      },
+      "secondaryCta": {
+        "label": "Explore Access Control",
+        "action": "navigate",
+        "href": "/services#access-control"
+      }
+    }
+  ],
   "sections": {
     "valueStrip": [
       {
@@ -46,7 +97,7 @@
     ],
     "coreCategories": {
       "eyebrow": "Electronic Security Specialists",
-      "heading": "Complete Electronic Security Solutions",
+      "heading": "Turnkey Electronic Security Solutions",
       "subheading": "From advanced CCTV systems to reliable alarm and access control solutions, we help you stay secure.",
       "items": [
         {
@@ -75,7 +126,7 @@
           "icon": "keyRound",
           "href": "/services#access-control",
           "image": {
-            "src": "/src/assets/images/service_access_maglock_1796996345162.jpg",
+            "src": "/src/assets/images/service_access_maglock_1796996345162.jpeg",
             "alt": "Biometric and RFID access control reader mounted at a Sandton glass office entrance"
           }
         },
@@ -90,8 +141,8 @@
           }
         },
         {
-          "title": "Gate Motors",
-          "description": "Sliding and swing gate automation with battery backup.",
+          "title": "Gate Motors & Automated Gate Systems",
+          "description": "Sliding and swing gate motor installation, automation, repairs, and battery backup.",
           "icon": "doorOpen",
           "href": "/services#gate-motors",
           "image": {
@@ -120,28 +171,38 @@
     },
     "trustSignals": {
       "eyebrow": "Verified Track Record",
-      "heading": "Over a Decade of Proven Security Workmanship",
-      "subheading": "Homeowners, body corporates, and facility managers across Gauteng trust our technicians for honest assessments and reliable hardware.",
+      "heading": "Trusted Electronic Security Installations Across Johannesburg, Sandton & Pretoria",
+      "subheading": "Over a Decade of Technical Workmanship for Homes, Residential Estates & Commercial Properties",
+      "paragraphs": [
+        "Property owners, body corporates, and facility managers across Gauteng rely on Quantico Security Solutions for dependable electronic security installations, system integration, and precision repairs. Based in Sandton, our employed installation technicians engineer every CCTV, alarm, electric fencing, and biometric access control system for long-term hardware reliability.",
+        "Whether you need high-definition CCTV installation in Johannesburg and Sandton, compliant wall-top electric fencing in Pretoria, or fast fault diagnostics for gate automation across Gauteng, we begin with an honest on-site assessment and an itemised written quote. We repair existing hardware wherever practical and never recommend unnecessary replacements."
+      ],
+      "ctaLabel": "Book Your Site Assessment",
+      "image": {
+        "src": "/src/assets/images/camera_installations.jpeg",
+        "alt": "Two Quantico Security Solutions installation specialists mounting commercial CCTV surveillance and biometric access control hardware at a Sandton office entrance, with a branded service vehicle, electric fencing, and boom gate visible",
+        "caption": "Quantico technical specialists installing commercial CCTV, access control, and perimeter automation systems in Gauteng."
+      },
       "metrics": [
         {
           "value": "10+ Years",
-          "label": "Field Experience",
-          "context": "Serving Gauteng homes and businesses since establishment"
+          "label": "Electronic Security Expertise",
+          "context": "Installing and maintaining CCTV, alarms, electric fencing, and access control across Gauteng."
         },
         {
           "value": "5.0 / 5",
-          "label": "Google Rating",
-          "context": "Verified client reviews for punctual and tidy installations"
+          "label": "Verified Google Rating",
+          "context": "Trusted by homeowners, body corporates, and businesses for punctual, neat workmanship."
         },
         {
           "value": "Top Pro",
-          "label": "Bark Top-Ranked",
-          "context": "Recognised specialist for CCTV, alarms, and gate automation"
+          "label": "Bark Top-Ranked Specialist",
+          "context": "Recognised in Johannesburg, Sandton, and Pretoria for CCTV installation and gate automation."
         },
         {
           "value": "Same-Week",
-          "label": "Site Assessments",
-          "context": "Dedicated technical crews in JHB, Sandton, and Pretoria"
+          "label": "On-Site Technical Assessments",
+          "context": "Local installation and repair technicians serving residential estates and commercial sites."
         }
       ]
     },
@@ -163,15 +224,15 @@
             "Battery-backed gate motors & alarm panels",
             "Clean, concealed cabling inside and out"
           ],
-          "ctaLabel": "Explore Residential Solutions",
-          "ctaPath": "/residential"
+          "ctaLabel": "Explore Home Services",
+          "ctaPath": "/services"
         },
         {
           "tag": "Offices, Retail & Warehouses",
           "title": "Commercial Security",
           "description": "Multi-zone access control, magnetic door locks, boom gate automation, high-resolution NVR surveillance, and structured Wi-Fi access points for business continuity.",
           "image": {
-            "src": "/src/assets/images/service_access_maglock_1796996345162.jpg",
+            "src": "/src/assets/images/service_access_maglock_1796996345162.jpeg",
             "alt": "Commercial glass entrance with biometric reader and magnetic lock in Sandton"
           },
           "points": [

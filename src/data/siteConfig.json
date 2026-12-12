@@ -3,8 +3,8 @@
   "shortName": "Quantico Security",
   "domain": "https://quanticosecurity.co.za",
   "logo": {
-    "src": "/assets/aistudio/cropped-Security-Shield-Logo-3-300x227_4947c33f.png",
-    "alt": "Quantico Security Solutions logo featuring a security shield, CCTV camera, and padlock"
+    "src": "/src/assets/images/logo.jpeg",
+    "alt": "Quantico Security Solutions - Electronic Security Systems logo"
   },
   "contact": {
     "phoneDisplay": "010 412 0070",
@@ -13,6 +13,8 @@
     "whatsappHref": "https://wa.me/27609974683",
     "email": "info@quanticosecurity.co.za",
     "emailHref": "mailto:info@quanticosecurity.co.za",
+    "salesEmail": "sales@quanticosecurity.co.za",
+    "salesEmailHref": "mailto:sales@quanticosecurity.co.za",
     "address": {
       "street": "Maude Street, Sandown West Tower, 2nd Floor",
       "landmark": "Nelson Mandela Square",
@@ -23,10 +25,9 @@
       "country": "ZA",
       "fullFormatted": "Maude Street, Sandown West Tower, 2nd Floor, Nelson Mandela Square, Sandton, 2196"
     },
+    "hoursSummary": "Mon - Fri: 08:00 - 17:00",
     "hours": [
-      { "days": "Monday - Friday", "time": "07:30 - 17:30" },
-      { "days": "Saturday", "time": "08:30 - 13:30" },
-      { "days": "Emergency Callouts", "time": "By Prior Arrangement" }
+      { "days": "Monday - Friday", "time": "08:00 - 17:00" }
     ]
   },
   "serviceAreas": [
@@ -47,7 +48,6 @@
     { "label": "Home", "path": "/" },
     { "label": "About", "path": "/about" },
     { "label": "Services", "path": "/services" },
-    { "label": "Residential", "path": "/residential" },
     { "label": "Contact", "path": "/contact" }
   ],
   "primaryCtaLabel": "Get a Quote",
@@ -73,7 +73,7 @@
       { "label": "Electric Fencing", "path": "/services#electric-fencing" },
       { "label": "Gate Motors & Boom Gates", "path": "/services#gate-motors" }
     ],
-    "contactTitle": "Head Office & Dispatch",
+    "contactTitle": "Head Office & Technical Desk",
     "copyright": "Quantico Security Solutions (Pty) Ltd. All rights reserved."
   },
   "quoteModal": {
