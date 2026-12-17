@@ -11,7 +11,7 @@
       "heroDescription": "Professional installation, upgrades, and fault repairs for homes, estates, and commercial sites across Gauteng.",
       "seoTitle": "Electronic Security Services | Quantico Security",
       "metaDescription": "CCTV, alarm systems, electric fencing, access control, gate motors, intercoms & Wi-Fi installed and repaired across Johannesburg, Sandton & Pretoria.",
-      "imageSrc": "/src/assets/images/sa_hero_cctv_installer_1797283297653.jpg",
+      "imageSrc": "/src/assets/images/Professional_CCTV_Installation.png",
       "imageAlt": "Electronic security technician in plain navy workwear mounting a bullet CCTV camera and conduit on an exterior wall"
     },
     "residential": {
@@ -118,7 +118,7 @@
         "idealFor": "Perimeter Walls, Estates, Industrial Yards",
         "icon": "zap",
         "image": {
-          "src": "/src/assets/images/sa_service_electric_fence_1797283300382.jpg",
+          "src": "/src/assets/images/sa_service_electric_fence_1797283300382.jpeg",
           "alt": "Electronic security technician tensioning wall-top electric fencing wire along a residential boundary wall"
         }
       },

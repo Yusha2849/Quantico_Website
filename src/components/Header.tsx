@@ -122,14 +122,6 @@ export function Header({ currentRoute, onOpenQuoteModal }: HeaderProps) {
 
           {/* Zone 3: Phone + Amber Get a Quote CTA + Mobile Trigger */}
           <div className="flex items-center gap-2 sm:gap-3 shrink-0">
-            <a
-              href={siteConfig.contact.phoneHref}
-              className="hidden xl:inline-flex items-center gap-2 px-3 py-2 text-base font-bold text-[#082452] hover:text-[#0e4da4] transition-colors tabular-nums whitespace-nowrap"
-            >
-              <Phone className="w-4 h-4 shrink-0" aria-hidden="true" />
-              <span>{siteConfig.contact.phoneDisplay}</span>
-            </a>
-
             <button
               type="button"
               onClick={() => onOpenQuoteModal()}

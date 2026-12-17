@@ -2,6 +2,7 @@ import { ArrowRight, Phone } from 'lucide-react';
 import homeData from '../data/homeData.json';
 import siteConfig from '../data/siteConfig.json';
 import { HomeHero } from '../components/HomeHero';
+import { GoogleReviews } from '../components/GoogleReviews';
 import { PropertySelector } from '../components/PropertySelector';
 import { SEOHead } from '../components/SEOHead';
 import { ServiceIcon } from '../components/ServiceIcon';
@@ -24,13 +25,13 @@ export function HomePage({ onOpenQuoteModal }: HomePageProps) {
       />
 
       {/* 1. Hero */}
-      <HomeHero onQuote={() => onOpenQuoteModal()} />
+      <HomeHero onQuote={(service) => onOpenQuoteModal(service)} />
 
       {/* 2. Proof strip */}
       <section className="bg-white border-b border-slate-200 py-5">
         <ul className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap justify-center gap-x-10 gap-y-2.5 text-base font-bold text-[#082452] text-center">
           <li>Over 10 years of experience</li>
-          <li>Johannesburg, Pretoria and surrounds</li>
+          <li>Johannesburg, Pretoria & Surrounding Areas</li>
           <li>
             <a
               href="https://maps.app.goo.gl/kVZ67tZ95wRr9jPd9"
@@ -200,26 +201,33 @@ export function HomePage({ onOpenQuoteModal }: HomePageProps) {
             </figcaption>
           </figure>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 pt-2">
+          <div className="pt-2 space-y-4">
             {homeData.sections.trustSignals.metrics.map((metric) => (
               <div
                 key={metric.label}
-                className="rounded-xl border border-slate-200 bg-white p-6 space-y-2 sm:col-span-2 lg:col-span-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4"
+                className="rounded-xl border border-slate-200 bg-white p-6 sm:px-8 sm:py-6 grid grid-cols-1 lg:grid-cols-12 items-start lg:items-center gap-4 lg:gap-8"
               >
-                <div className="flex items-baseline gap-4">
-                  <p className="text-3xl sm:text-4xl font-extrabold text-[#082452] tabular-nums shrink-0">
+                <div className="lg:col-span-5 flex flex-col sm:flex-row sm:items-center gap-1.5 sm:gap-4">
+                  <p className="text-3xl sm:text-4xl font-extrabold text-[#082452] tabular-nums leading-none shrink-0">
                     {metric.value}
                   </p>
-                  <p className="text-lg font-bold text-[#0e4da4]">{metric.label}</p>
+                  <p className="text-lg sm:text-xl font-bold text-[#0e4da4] leading-snug">
+                    {metric.label}
+                  </p>
                 </div>
-                <p className="text-base text-slate-700 leading-relaxed">{metric.context}</p>
+                <p className="lg:col-span-7 text-base text-slate-700 leading-relaxed lg:border-l lg:border-slate-200 lg:pl-8">
+                  {metric.context}
+                </p>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* 6. Bottom Conversion Banner */}
+      {/* 6. Top 5 Google Reviews */}
+      <GoogleReviews />
+
+      {/* 7. Bottom Conversion Banner */}
       <section className="bg-[#082452] text-white py-12 sm:py-14">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
           <div className="space-y-2 max-w-2xl">

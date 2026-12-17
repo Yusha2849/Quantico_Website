@@ -47,7 +47,7 @@ const SECTOR_FOCUS_OPTIONS: Record<SectorKey, SystemFocusOption[]> = {
       id: 'home-fence',
       label: 'Electric Fencing',
       quoteService: 'Electric Fencing',
-      imageSrc: '/src/assets/images/sa_service_electric_fence_1797283300382.jpg',
+      imageSrc: '/src/assets/images/sa_service_electric_fence_1797283300382.jpeg',
       imageAlt:
         'Electronic security technician in plain navy workwear tensioning wall-top electric fencing wire at a residential boundary',
     },
@@ -81,7 +81,7 @@ const SECTOR_FOCUS_OPTIONS: Record<SectorKey, SystemFocusOption[]> = {
       id: 'biz-fence',
       label: 'Electric Fencing',
       quoteService: 'Electric Fencing',
-      imageSrc: '/src/assets/images/sa_service_electric_fence_1797283300382.jpg',
+      imageSrc: '/src/assets/images/sa_service_electric_fence_1797283300382.jpeg',
       imageAlt:
         'Electronic security technician in plain navy workwear tensioning wall-top electric fencing wire along a perimeter wall',
     },

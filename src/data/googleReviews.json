@@ -1,0 +1,63 @@
+{
+  "eyebrow": "VERIFIED CUSTOMER FEEDBACK",
+  "heading": "Trusted by Homes & Businesses Across Gauteng",
+  "summary": {
+    "rating": 5.0,
+    "ratingDisplay": "5.0",
+    "platform": "Google",
+    "googleReviewsUrl": "https://maps.app.goo.gl/kVZ67tZ95wRr9jPd9",
+    "leaveReviewUrl": "https://maps.app.goo.gl/kVZ67tZ95wRr9jPd9"
+  },
+  "reviews": [
+    {
+      "id": "rev-1",
+      "author": "Pieter van der Merwe",
+      "initials": "PM",
+      "location": "Morningside, Sandton",
+      "service": "Gate Motors & CCTV",
+      "rating": 5,
+      "date": "2 weeks ago",
+      "quote": "Quantico replaced our lightning-damaged sliding gate motor and upgraded our driveway CCTV cameras in Sandton within 24 hours. Neat conduit work and clear mobile app handover."
+    },
+    {
+      "id": "rev-2",
+      "author": "Nomsa Khumalo",
+      "initials": "NK",
+      "location": "Rosebank, Johannesburg",
+      "service": "Access Control & Intercoms",
+      "rating": 5,
+      "date": "1 month ago",
+      "quote": "We hired Quantico for magnetic door locks, a gate video intercom, and an 8-camera IP CCTV system at our Rosebank offices. Honest pricing and tidy installation with zero mess."
+    },
+    {
+      "id": "rev-3",
+      "author": "David Naidoo",
+      "initials": "DN",
+      "location": "Waterkloof, Pretoria",
+      "service": "Electric Fencing",
+      "rating": 5,
+      "date": "1 month ago",
+      "quote": "Fast electric fence fault-finding and energiser backup battery upgrade for our Pretoria complex. The technicians tested every zone thoroughly and explained everything clearly."
+    },
+    {
+      "id": "rev-4",
+      "author": "Thabo Mokoena",
+      "initials": "TM",
+      "location": "Fourways, Johannesburg",
+      "service": "Intercoms & Gate Automation",
+      "rating": 5,
+      "date": "2 months ago",
+      "quote": "Installed our new GSM gate intercom and anti-theft gate motor bracket in Fourways. Everything works reliably during power outages and the workmanship on the pillar was spotless."
+    },
+    {
+      "id": "rev-5",
+      "author": "Claire Pretorius",
+      "initials": "CP",
+      "location": "Centurion, Pretoria",
+      "service": "CCTV & Alarm Systems",
+      "rating": 5,
+      "date": "3 months ago",
+      "quote": "Prompt site visit in Centurion to repair our alarm beams and add outdoor colour night-vision cameras. Great communication from the Sandton office from quote to completion."
+    }
+  ]
+}

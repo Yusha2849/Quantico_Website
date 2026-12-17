@@ -106,7 +106,7 @@
           "icon": "camera",
           "href": "/services#cctv-camera-systems",
           "image": {
-            "src": "/src/assets/images/sa_hero_cctv_installer_1797283297653.jpg",
+            "src": "/src/assets/images/media_fec1463c65ed31f1f1e793557f6d3de3.jpg",
             "alt": "Electronic security technician in navy workwear mounting an exterior CCTV bullet camera with neat PVC conduit"
           }
         },
@@ -136,7 +136,7 @@
           "icon": "zap",
           "href": "/services#electric-fencing",
           "image": {
-            "src": "/src/assets/images/sa_service_electric_fence_1797283300382.jpg",
+            "src": "/src/assets/images/sa_service_electric_fence_1797283300382.jpeg",
             "alt": "Electronic security technician tensioning wall-top electric fencing wire along a residential boundary wall"
           }
         },
@@ -193,13 +193,13 @@
       "image": {
         "src": "/src/assets/images/sa_track_record_installers_1797283298984.jpg",
         "alt": "Two electronic security technicians routing white PVC conduit and sealing a junction box below a dome CCTV camera",
-        "caption": "Employed installation technicians routing weatherproof conduit and commissioning exterior CCTV hardware in Gauteng."
+        "caption": "Guaranteed workmanship commissioning"
       },
       "metrics": [
         {
           "value": "10+ Years",
           "label": "Electronic Security Expertise",
-          "context": "Installing and maintaining CCTV, alarms, electric fencing, and access control across Gauteng."
+          "context": "Installing and maintaining CCTV, Alarms, Intercoms, Gate Motors, Electric Fencing, and Access Control across Gauteng."
         }
       ]
     },

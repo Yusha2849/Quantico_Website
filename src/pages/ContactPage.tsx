@@ -10,10 +10,11 @@ interface ContactPageProps {
   onOpenQuoteModal?: (service?: string) => void;
 }
 
-const GOOGLE_MAP_EMBED_URL =
-  'https://www.google.com/maps?q=Sandown+West+Tower,+Maude+Street,+Sandown,+Sandton,+2196&output=embed';
-const GOOGLE_MAPS_DIRECTIONS_URL =
-  'https://www.google.com/maps/search/?api=1&query=Sandown+West+Tower,+Maude+Street,+Sandown,+Sandton,+2196';
+const MAP_SEARCH_QUERY = encodeURIComponent(
+  'Quantico Security Solutions (Pty) Ltd Electronic Security Systems Johannesburg'
+);
+const GOOGLE_MAP_EMBED_URL = `https://www.google.com/maps?q=${MAP_SEARCH_QUERY}&output=embed`;
+const GOOGLE_MAPS_DIRECTIONS_URL = `https://www.google.com/maps/search/?api=1&query=${MAP_SEARCH_QUERY}`;
 
 export function ContactPage({ onOpenQuoteModal }: ContactPageProps) {
   const handleHeroQuote = () => {
@@ -87,7 +88,7 @@ export function ContactPage({ onOpenQuoteModal }: ContactPageProps) {
 
                 <div className="relative w-full h-[360px] lg:h-auto lg:flex-1 lg:min-h-[320px] bg-slate-100">
                   <iframe
-                    title="Quantico Security Solutions Head Office on Google Maps — Sandown West Tower, Sandton"
+                    title="Quantico Security Solutions (Pty) Ltd Electronic Security Systems Johannesburg on Google Maps"
                     src={GOOGLE_MAP_EMBED_URL}
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"

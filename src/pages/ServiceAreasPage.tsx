@@ -63,7 +63,7 @@ export function ServiceAreasPage({ onOpenQuoteModal }: ServiceAreasPageProps) {
         eyebrow="Gauteng & Major Metros"
         title="Security Installation Service Areas in Gauteng"
         description="Dispatched from our Sandton head office, our employed installation and repair technicians service residential estates, private homes, and commercial sites across Johannesburg, Sandton, and Pretoria."
-        imageSrc="/src/assets/images/sa_service_electric_fence_1797283300382.jpg"
+        imageSrc="/src/assets/images/sa_service_electric_fence_1797283300382.jpeg"
         imageAlt="Electronic security technician in plain navy workwear tensioning perimeter wall-top electric fencing in Gauteng"
         onQuote={() => onOpenQuoteModal()}
       />
