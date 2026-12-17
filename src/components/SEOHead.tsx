@@ -1,4 +1,5 @@
 import { useEffect } from 'react';
+import aboutData from '../data/aboutData.json';
 import siteConfig from '../data/siteConfig.json';
 import servicesData from '../data/servicesData.json';
 
@@ -6,8 +7,20 @@ interface SEOHeadProps {
   title: string;
   description: string;
   canonicalPath: string;
-  schemaType?: 'localBusiness' | 'services' | 'about';
+  schemaType?: 'localBusiness' | 'services' | 'about' | 'serviceAreas';
 }
+
+const ALL_SERVICE_AREAS = Array.from(
+  new Set([
+    ...siteConfig.serviceAreas,
+    ...aboutData.sections.coverage.regions.flatMap((region) =>
+      region.areas
+        .split(',')
+        .map((suburb) => suburb.trim())
+        .filter(Boolean)
+    ),
+  ])
+);
 
 function upsertMeta(selector: string, attrName: 'name' | 'property', attrValue: string, content: string) {
   let el = document.querySelector<HTMLMetaElement>(selector);
@@ -61,8 +74,8 @@ export function SEOHead({ title, description, canonicalPath, schemaType = 'local
         postalCode: siteConfig.contact.address.postalCode,
         addressCountry: siteConfig.contact.address.country,
       },
-      areaServed: siteConfig.serviceAreas.map((area) => ({
-        '@type': 'City',
+      areaServed: ALL_SERVICE_AREAS.map((area) => ({
+        '@type': 'Place',
         name: area,
       })),
       openingHoursSpecification: [
@@ -73,11 +86,6 @@ export function SEOHead({ title, description, canonicalPath, schemaType = 'local
           closes: '17:00',
         },
       ],
-      aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '5.0',
-        reviewCount: '48',
-      },
     };
 
     const graph: Record<string, unknown>[] = [localBusinessSchema];
@@ -87,7 +95,7 @@ export function SEOHead({ title, description, canonicalPath, schemaType = 'local
         '@type': 'Service',
         serviceType: 'Electronic Security Installation & Repair',
         provider: { '@id': `${siteConfig.domain}/#organization` },
-        areaServed: siteConfig.serviceAreas,
+        areaServed: ALL_SERVICE_AREAS,
         hasOfferCatalog: {
           '@type': 'OfferCatalog',
           name: 'Quantico Security Solutions Services',

@@ -24,27 +24,23 @@ export function Footer() {
                 src={siteConfig.logo.src}
                 alt={siteConfig.logo.alt}
                 loading="lazy"
-                className="h-16 sm:h-[72px] w-auto object-contain"
+                className="h-14 sm:h-16 w-auto object-contain"
               />
             </a>
-            <p className="text-sm leading-relaxed text-slate-300 max-w-sm">
+            <p className="text-base leading-relaxed text-slate-300 max-w-sm">
               {siteConfig.footer.summary}
             </p>
-            <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs font-medium text-[#14d0fa]">
-              <span>{siteConfig.credentials.yearsExperience}</span>
-              <span aria-hidden="true" className="text-slate-500">·</span>
-              <span>{siteConfig.credentials.googleRating}</span>
-              <span aria-hidden="true" className="text-slate-500">·</span>
-              <span>{siteConfig.credentials.barkStatus}</span>
-            </div>
+            <p className="text-sm font-medium text-slate-300">
+              {siteConfig.credentials.yearsExperience}
+            </p>
           </div>
 
           {/* Column 2: Quick Links */}
           <div className="lg:col-span-2">
-            <h3 className="text-sm font-semibold text-white tracking-wide mb-4">
+            <h3 className="text-base font-bold text-white tracking-wide mb-4">
               {siteConfig.footer.quickLinksTitle}
             </h3>
-            <ul className="space-y-2.5 text-sm">
+            <ul className="space-y-2.5 text-base">
               {siteConfig.navigation.map((item) => (
                 <li key={item.path}>
                   <a
@@ -53,7 +49,7 @@ export function Footer() {
                       e.preventDefault();
                       navigateTo(item.path);
                     }}
-                    className="text-slate-300 hover:text-[#14d0fa] transition-colors"
+                    className="text-slate-300 hover:text-white transition-colors"
                   >
                     {item.label}
                   </a>
@@ -65,7 +61,7 @@ export function Footer() {
                     href={siteConfig.onlineStore.url}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="text-slate-300 hover:text-[#14d0fa] transition-colors"
+                    className="text-slate-300 hover:text-white transition-colors"
                   >
                     {siteConfig.onlineStore.label}
                   </a>
@@ -76,10 +72,10 @@ export function Footer() {
 
           {/* Column 3: Core Services */}
           <div className="lg:col-span-3">
-            <h3 className="text-sm font-semibold text-white tracking-wide mb-4">
+            <h3 className="text-base font-bold text-white tracking-wide mb-4">
               {siteConfig.footer.servicesTitle}
             </h3>
-            <ul className="space-y-2.5 text-sm">
+            <ul className="space-y-2.5 text-base">
               {siteConfig.footer.servicesLinks.map((item) => (
                 <li key={item.path}>
                   <a
@@ -88,7 +84,7 @@ export function Footer() {
                       e.preventDefault();
                       navigateTo(item.path);
                     }}
-                    className="text-slate-300 hover:text-[#14d0fa] transition-colors"
+                    className="text-slate-300 hover:text-white transition-colors"
                   >
                     {item.label}
                   </a>
@@ -99,50 +95,50 @@ export function Footer() {
 
           {/* Column 4: Head Office & Contact */}
           <div className="lg:col-span-3 space-y-3.5">
-            <h3 className="text-sm font-semibold text-white tracking-wide mb-4">
+            <h3 className="text-base font-bold text-white tracking-wide mb-4">
               {siteConfig.footer.contactTitle}
             </h3>
-            <div className="space-y-3 text-sm">
+            <div className="space-y-3 text-base">
               <a
                 href={siteConfig.contact.phoneHref}
-                className="flex items-center gap-2.5 text-white font-semibold hover:text-[#14d0fa] transition-colors tabular-nums"
+                className="flex items-center gap-2.5 text-white font-semibold hover:text-slate-200 transition-colors tabular-nums"
               >
-                <Phone className="w-4 h-4 text-[#14d0fa] shrink-0" aria-hidden="true" />
+                <Phone className="w-4 h-4 text-slate-300 shrink-0" aria-hidden="true" />
                 <span>{siteConfig.contact.phoneDisplay}</span>
               </a>
               <a
                 href={siteConfig.contact.whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center gap-2.5 text-slate-300 hover:text-[#14d0fa] transition-colors tabular-nums"
+                className="flex items-center gap-2.5 text-[#ffb000] font-semibold hover:underline transition-colors tabular-nums"
               >
-                <MessageCircle className="w-4 h-4 text-[#14d0fa] shrink-0" aria-hidden="true" />
-                <span>WhatsApp Sales Department: {siteConfig.contact.whatsappDisplay}</span>
+                <MessageCircle className="w-4 h-4 text-[#ffb000] shrink-0" aria-hidden="true" />
+                <span>WhatsApp: {siteConfig.contact.whatsappDisplay}</span>
               </a>
               <a
                 href={siteConfig.contact.salesEmailHref}
-                className="flex items-center gap-2.5 text-slate-300 hover:text-[#14d0fa] transition-colors break-all"
+                className="flex items-center gap-2.5 text-slate-300 hover:text-white transition-colors break-all"
               >
-                <Mail className="w-4 h-4 text-[#14d0fa] shrink-0" aria-hidden="true" />
+                <Mail className="w-4 h-4 text-slate-300 shrink-0" aria-hidden="true" />
                 <span>Sales: {siteConfig.contact.salesEmail}</span>
               </a>
               <a
                 href={siteConfig.contact.emailHref}
-                className="flex items-center gap-2.5 text-slate-300 hover:text-[#14d0fa] transition-colors break-all"
+                className="flex items-center gap-2.5 text-slate-300 hover:text-white transition-colors break-all"
               >
-                <Mail className="w-4 h-4 text-[#14d0fa] shrink-0" aria-hidden="true" />
+                <Mail className="w-4 h-4 text-slate-300 shrink-0" aria-hidden="true" />
                 <span>{siteConfig.contact.email}</span>
               </a>
               <div className="flex items-start gap-2.5 text-white pt-1">
-                <Clock className="w-4 h-4 text-[#14d0fa] shrink-0 mt-0.5" aria-hidden="true" />
-                <div className="text-xs leading-relaxed">
+                <Clock className="w-4 h-4 text-slate-300 shrink-0 mt-1" aria-hidden="true" />
+                <div className="text-sm leading-relaxed">
                   <p className="font-semibold text-white">Trading Hours</p>
                   <p className="text-slate-200 tabular-nums">{siteConfig.contact.hoursSummary}</p>
                 </div>
               </div>
               <div className="flex items-start gap-2.5 text-slate-300 pt-1">
-                <MapPin className="w-4 h-4 text-[#14d0fa] shrink-0 mt-0.5" aria-hidden="true" />
-                <address className="not-italic text-xs leading-relaxed text-slate-300">
+                <MapPin className="w-4 h-4 text-slate-300 shrink-0 mt-1" aria-hidden="true" />
+                <address className="not-italic text-sm leading-relaxed text-slate-300">
                   {siteConfig.contact.address.fullFormatted}
                 </address>
               </div>
@@ -150,7 +146,7 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-slate-400">
+        <div className="mt-12 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-sm text-slate-400">
           <p>
             © {currentYear} {siteConfig.footer.copyright}
           </p>

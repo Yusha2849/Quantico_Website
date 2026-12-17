@@ -1,146 +1,51 @@
 {
-  "seoTitle": "Security Installation & Repairs | Quantico Security",
-  "metaDescription": "Full electronic security installation & repairs: CCTV, alarms, access control, maglocks, electric fences, boom gates, Wi-Fi & TV mounting in Gauteng.",
+  "seoTitle": "Electronic Security Services | Quantico Security",
+  "metaDescription": "CCTV, alarm systems, electric fencing, access control, gate motors, intercoms & Wi-Fi installed and repaired across Johannesburg, Sandton & Pretoria.",
   "canonicalPath": "/services",
-  "heroSlides": [
-    {
-      "id": "services-slide-cctv",
-      "kicker": "Installation, Upgrades & Repairs",
-      "headlinePrefix": "Professional Turnkey",
-      "headlineHighlight": "Electronic Security Solutions",
-      "description": "High-definition IP CCTV installations, NVR upgrades, smart intrusion alarms, and fast hardware diagnostics for Gauteng homes, estates, and commercial properties.",
-      "metaNote": "HD & 4K Systems · Mobile Viewing · Expert Repairs",
-      "image": {
-        "src": "/src/assets/images/hero_services_dome_1796995908128.jpg",
-        "alt": "High-definition white dome CCTV security camera mounted on a modern concrete building soffit",
-        "objectPosition": "object-[72%_center] md:object-center"
-      },
-      "primaryCta": {
-        "label": "Quote CCTV & Alarms",
-        "action": "quote",
-        "quoteService": "CCTV Camera Systems"
-      },
-      "secondaryCta": {
-        "label": "Browse All 10 Services",
-        "action": "scroll",
-        "targetId": "services-directory"
-      }
+  "sectorMeta": {
+    "all": {
+      "route": "/services",
+      "label": "All Services",
+      "subtitle": "Residential & Commercial (10)",
+      "h1": "Electronic Security Services in Johannesburg & Pretoria",
+      "heroDescription": "Professional installation, upgrades, and fault repairs for homes, estates, and commercial sites across Gauteng.",
+      "seoTitle": "Electronic Security Services | Quantico Security",
+      "metaDescription": "CCTV, alarm systems, electric fencing, access control, gate motors, intercoms & Wi-Fi installed and repaired across Johannesburg, Sandton & Pretoria.",
+      "imageSrc": "/src/assets/images/sa_hero_cctv_installer_1797283297653.jpg",
+      "imageAlt": "Electronic security technician in plain navy workwear mounting a bullet CCTV camera and conduit on an exterior wall"
     },
-    {
-      "id": "services-slide-perimeter",
-      "kicker": "Electric Fencing & Gate Automation",
-      "headlinePrefix": "Gate Motors, Intercoms",
-      "headlineHighlight": "& Electric Fencing",
-      "description": "Compliant multi-strand wall-top electric fences, fault tracing, Centurion sliding and swing gate motor installations, safety beams, and GSM video intercoms.",
-      "metaNote": "Battery backup ready · Anti-theft brackets · Same-week callouts",
-      "image": {
-        "src": "/src/assets/images/Gate_motor_repairs.jpeg",
-        "alt": "Quantico technician inspecting a sliding gate motor and video intercom panel at a residential estate entrance",
-        "objectPosition": "object-[42%_center] md:object-center"
-      },
-      "primaryCta": {
-        "label": "Quote Gate & Fence Work",
-        "action": "quote",
-        "quoteService": "Gate Motors & Automated Gate Systems"
-      },
-      "secondaryCta": {
-        "label": "View Gate Motor Details",
-        "action": "scroll",
-        "targetId": "gate-motors"
-      }
+    "residential": {
+      "route": "/home-security",
+      "label": "Residential",
+      "subtitle": "Homes, complexes & estates (7)",
+      "h1": "Home Security Installations & Repairs in Gauteng",
+      "heroDescription": "Home CCTV, intrusion alarms, electric fencing, battery-backed gate motors, intercoms, Wi-Fi, and clean TV mounting.",
+      "seoTitle": "Home Security Systems JHB & PTA | Quantico Security",
+      "metaDescription": "Home CCTV, alarms, electric fencing, gate motors, intercoms, Wi-Fi & TV mounting installed and repaired across Johannesburg, Sandton & Pretoria.",
+      "imageSrc": "/src/assets/images/sa_property_home_gate_1797283298240.jpg",
+      "imageAlt": "Electronic security technician in plain navy workwear testing an automated sliding driveway gate motor with a multimeter"
     },
-    {
-      "id": "services-slide-access",
-      "kicker": "Commercial Access & Infrastructure",
-      "headlinePrefix": "Biometric Access, Maglocks",
-      "headlineHighlight": "& Enterprise Wi-Fi",
-      "description": "Networked biometric and RFID readers, heavy-duty electromagnetic door locks, ceiling PoE Wi-Fi access points, and flush commercial AV wall installations.",
-      "metaNote": "Structured Cat6 cabling · Audit-trail access control",
-      "image": {
-        "src": "/src/assets/images/Biometric Access.jpeg",
-        "alt": "Quantico technicians installing a ceiling Wi-Fi access point beside a glass office doorway fitted with a biometric access terminal",
-        "objectPosition": "object-[48%_center] md:object-center"
-      },
-      "primaryCta": {
-        "label": "Quote Access Control",
-        "action": "quote",
-        "quoteService": "Access Control"
-      },
-      "secondaryCta": {
-        "label": "View Access & Maglocks",
-        "action": "scroll",
-        "targetId": "access-control"
-      }
+    "commercial": {
+      "route": "/business-security",
+      "label": "Commercial",
+      "subtitle": "Offices, retail & warehouses (8)",
+      "h1": "Commercial Security Systems for Gauteng Businesses",
+      "heroDescription": "IP surveillance, biometric access control, electromagnetic locks, boom gates, electric fencing, and structured Wi-Fi for workplaces.",
+      "seoTitle": "Commercial Security Systems | Quantico Security",
+      "metaDescription": "Commercial CCTV, biometric access control, magnetic door locks, boom gates, electric fencing & enterprise Wi-Fi installed in Johannesburg & Pretoria.",
+      "imageSrc": "/src/assets/images/sa_property_business_access_1797283299018.jpg",
+      "imageAlt": "Electronic security technician in plain navy workwear installing a biometric access reader and magnetic door lock at an office entrance"
     }
-  ],
-  "spotlightImage": {
-    "src": "/src/assets/images/mobile_cctv_monitoring_1796995907104.jpg",
-    "alt": "Homeowner viewing a live 4-camera CCTV feed on a smartphone outdoors at twilight"
-  },
-  "capabilityStrip": [
-    { "label": "HD & 4K Systems", "icon": "camera" },
-    { "label": "Remote Mobile Access", "icon": "smartphone" },
-    { "label": "Smart Detection Alerts", "icon": "bell" },
-    { "label": "Backup & Resilience", "icon": "batteryCharging" },
-    { "label": "Repairs & Maintenance", "icon": "wrench" }
-  ],
-  "spotlight": {
-    "eyebrow": "Smarter Security",
-    "heading": "Keep What Matters Most Safe and Secure",
-    "description": "Whether upgrading a legacy DVR to IP cameras, troubleshooting an electric fence fault, or outfitting a multi-door commercial office with biometric access control, our technical teams deliver clean, dependable results.",
-    "bullets": [
-      "Indoor & outdoor commercial-grade hardware",
-      "Remote live viewing & playback on iOS, Android, and desktop",
-      "Rapid fault-finding on existing third-party installations",
-      "Scalable layouts from single homes to multi-tenant estates",
-      "Ongoing preventive maintenance and battery replacements"
-    ],
-    "ctaLabel": "Book a Site Assessment"
-  },
-  "process": {
-    "eyebrow": "Our Process",
-    "heading": "Simple. Secure. Hassle-Free.",
-    "steps": [
-      {
-        "number": "01",
-        "title": "Consultation & Site Assessment",
-        "detail": "We inspect your perimeter, entry points, and cabling paths.",
-        "icon": "messageSquare"
-      },
-      {
-        "number": "02",
-        "title": "Custom Solution & Quote",
-        "detail": "Receive a clear, itemised proposal with hardware options.",
-        "icon": "clipboardList"
-      },
-      {
-        "number": "03",
-        "title": "Professional Installation",
-        "detail": "Neat conduit, weatherproof terminations, and full testing.",
-        "icon": "wrench"
-      },
-      {
-        "number": "04",
-        "title": "Handover & Ongoing Support",
-        "detail": "App setup, user training, and responsive repair callouts.",
-        "icon": "shieldCheck"
-      }
-    ]
   },
   "servicesCatalog": {
-    "eyebrow": "Complete Service Directory",
-    "heading": "All Electronic Security & Technical Services",
-    "subheading": "Filter by category or explore each service below. Every discipline covers both brand-new installations and expert repairs.",
-    "categories": [
-      { "id": "all", "label": "All Services (10)" },
-      { "id": "surveillance", "label": "Surveillance & Alarms" },
-      { "id": "access", "label": "Access & Perimeter" },
-      { "id": "connectivity", "label": "Wi-Fi & AV Mounting" }
-    ],
+    "eyebrow": "Service Directory",
+    "heading": "Electronic Security Installation & Repair",
+    "subheading": "Select Residential, Commercial, or All Systems below. Every discipline includes new installations and hardware diagnostics.",
     "items": [
       {
         "id": "cctv-camera-systems",
         "number": "01",
+        "sectorGroup": "shared",
         "category": "surveillance",
         "title": "CCTV Camera Systems",
         "summary": "High-definition IP and analogue CCTV installations, NVR/DVR replacements, and camera fault repairs with mobile viewing.",
@@ -149,13 +54,14 @@
         "idealFor": "Homes, Complexes, Offices, Warehouses",
         "icon": "camera",
         "image": {
-          "src": "/src/assets/images/hero_services_dome_1796995908128.jpg",
-          "alt": "High-definition dome CCTV camera installation in Johannesburg and Sandton"
+          "src": "/src/assets/images/sa_hero_cctv_installer_1797283297653.jpg",
+          "alt": "Electronic security technician mounting a weatherproof outdoor CCTV bullet camera with neat PVC conduit"
         }
       },
       {
         "id": "alarm-systems",
         "number": "02",
+        "sectorGroup": "shared",
         "category": "surveillance",
         "title": "Alarm Systems",
         "summary": "Reliable wired and wireless intrusion detection systems with outdoor perimeter beams and armed-response compatibility.",
@@ -164,13 +70,14 @@
         "idealFor": "Residences, Retail Stores, Offices",
         "icon": "bell",
         "image": {
-          "src": "/src/assets/images/service_alarm_panel_1796996344027.jpg",
-          "alt": "Smart intrusion alarm system keypad installed for a Gauteng home"
+          "src": "/src/assets/images/sa_service_alarm_installer_1797283298892.jpg",
+          "alt": "Electronic security technician wiring a backlit interior intrusion alarm keypad"
         }
       },
       {
         "id": "access-control",
         "number": "03",
+        "sectorGroup": "commercial",
         "category": "access",
         "title": "Access Control",
         "summary": "Controlled pedestrian and staff entry systems designed to restrict unauthorised access and maintain entry audit trails.",
@@ -179,13 +86,14 @@
         "idealFor": "Corporate Offices, Estates, Clinics",
         "icon": "keyRound",
         "image": {
-          "src": "/src/assets/images/service_access_maglock_1796996345162.jpeg",
-          "alt": "Biometric and RFID access control terminal at a Sandton corporate entrance"
+          "src": "/src/assets/images/sa_property_business_access_1797283299018.jpg",
+          "alt": "Electronic security installer fitting a biometric access control reader at a commercial glass entrance"
         }
       },
       {
         "id": "magnetic-door-locks",
         "number": "04",
+        "sectorGroup": "commercial",
         "category": "access",
         "title": "Magnetic Door Locks",
         "summary": "Heavy-duty electromagnetic locks (maglocks) and electric strikes fitted neatly to aluminium, glass, timber, and steel doors.",
@@ -194,13 +102,14 @@
         "idealFor": "Commercial Entrances, Server Rooms, Receptions",
         "icon": "lock",
         "image": {
-          "src": "/src/assets/images/hero_commercial_cctv_1796995906922.jpg",
-          "alt": "Commercial glass entrance equipped with magnetic door locks and surveillance in Johannesburg"
+          "src": "/src/assets/images/sa_service_maglock_installer_1797514970834.jpg",
+          "alt": "Electronic security technician fastening an overhead electromagnetic door lock onto an aluminium office entrance"
         }
       },
       {
         "id": "electric-fencing",
         "number": "05",
+        "sectorGroup": "shared",
         "category": "access",
         "title": "Electric Fencing",
         "summary": "Effective perimeter deterrence combining compliant wall-top energisers, multi-strand wiring, and gate contact integration.",
@@ -209,13 +118,14 @@
         "idealFor": "Perimeter Walls, Estates, Industrial Yards",
         "icon": "zap",
         "image": {
-          "src": "/src/assets/images/service_electric_fence_1796996347120.jpg",
-          "alt": "Wall-top electric fencing installation along a residential perimeter in Pretoria"
+          "src": "/src/assets/images/sa_service_electric_fence_1797283300382.jpg",
+          "alt": "Electronic security technician tensioning wall-top electric fencing wire along a residential boundary wall"
         }
       },
       {
         "id": "intercoms",
         "number": "06",
+        "sectorGroup": "shared",
         "category": "access",
         "title": "Intercoms",
         "summary": "Clear audio, IP video, and GSM cellular intercom systems allowing secure visitor verification before opening gates.",
@@ -224,28 +134,30 @@
         "idealFor": "Driveway Gates, Townhouse Complexes, Offices",
         "icon": "phoneCall",
         "image": {
-          "src": "/src/assets/images/mobile_cctv_monitoring_1796995907104.jpg",
-          "alt": "Smartphone video verification and remote intercom monitoring for gated properties"
+          "src": "/src/assets/images/sa_service_intercom_installer_1797283368877.jpg",
+          "alt": "Electronic security installer wiring a gate intercom call station mounted on an entrance pillar"
         }
       },
       {
         "id": "gate-motors",
         "number": "07",
+        "sectorGroup": "residential",
         "category": "access",
         "title": "Gate Motors & Automated Gate Systems",
         "summary": "Reliable installation, automation, preventive maintenance, and repair of sliding and swing gate motor systems engineered for daily cycles and load-shedding backup.",
         "installScope": "New gate motor installations, automated gate systems, rack welding/mounting, safety infrared beams, and anti-theft steel cages.",
         "repairScope": "Routine maintenance, PCB controller repairs, battery replacements, limit switch calibration, and track/wheel alignment.",
-        "idealFor": "Private Homes, Complexes, Commercial Entrances",
+        "idealFor": "Private Homes, Complexes, Residential Estates",
         "icon": "doorOpen",
         "image": {
-          "src": "/src/assets/images/service_gate_intercom_1796996345150.jpg",
-          "alt": "Automated driveway sliding gate motor and intercom installation in Sandton"
+          "src": "/src/assets/images/sa_property_home_gate_1797283298240.jpg",
+          "alt": "Electronic security technician testing an automated sliding driveway gate motor with a multimeter"
         }
       },
       {
         "id": "boom-gates",
         "number": "08",
+        "sectorGroup": "commercial",
         "category": "access",
         "title": "Automated / Manual Boom Gates",
         "summary": "Heavy-duty vehicle barrier systems for controlled traffic flow at estate gates, office parks, and industrial yards.",
@@ -254,13 +166,14 @@
         "idealFor": "Office Parks, Complexes, Warehouses",
         "icon": "shieldAlert",
         "image": {
-          "src": "/src/assets/images/about_tech_team_1796996346680.jpg",
-          "alt": "Security technicians configuring automated access controllers for boom gates in Gauteng"
+          "src": "/src/assets/images/sa_service_boom_gate_installer_1797514970014.jpg",
+          "alt": "Electronic security technician calibrating internal control wiring inside a commercial boom gate cabinet"
         }
       },
       {
         "id": "wifi-access-points",
         "number": "09",
+        "sectorGroup": "shared",
         "category": "connectivity",
         "title": "Wi-Fi Access Points",
         "summary": "Structured Cat6 cabling and enterprise ceiling or outdoor Wi-Fi access points delivering stable, full-property coverage.",
@@ -269,23 +182,24 @@
         "idealFor": "Double-Storey Homes, Offices, Security Guardhouses",
         "icon": "wifi",
         "image": {
-          "src": "/src/assets/images/service_wifi_av_1796996346793.jpg",
-          "alt": "Ceiling-mounted enterprise Wi-Fi access point in a modern Johannesburg interior"
+          "src": "/src/assets/images/sa_service_wifi_installer_1797514969093.jpg",
+          "alt": "Technician mounting a round white enterprise PoE Wi-Fi access point onto a ceiling with Cat6 cabling"
         }
       },
       {
         "id": "tv-soundbar-installations",
         "number": "10",
+        "sectorGroup": "residential",
         "category": "connectivity",
         "title": "TV & SoundBar Installations",
-        "summary": "Precision wall-mounting for flat-screen TVs and soundbars with concealed cable routing for clean residential and boardroom spaces.",
+        "summary": "Precision wall-mounting for flat-screen TVs and soundbars with concealed cable routing for clean residential spaces.",
         "installScope": "Fixed, tilt, or full-motion brackets on brick or drywall, laser levelling, soundbar brackets, and trunking.",
         "repairScope": "Loose bracket reinforcement, cable concealment upgrades, and HDMI/optical re-termination.",
-        "idealFor": "Living Rooms, Patios, Boardrooms, Receptions",
+        "idealFor": "Living Rooms, Patios, Entertainment Areas",
         "icon": "tv",
         "image": {
-          "src": "/src/assets/images/hero_residential_dusk_1796995907762.jpg",
-          "alt": "Contemporary South African residence equipped with clean indoor AV mounting and home security"
+          "src": "/src/assets/images/sa_service_tv_installer_1797514969349.jpg",
+          "alt": "Technician using a spirit level to mount a flat-screen TV and soundbar cleanly on a living room wall"
         }
       }
     ]

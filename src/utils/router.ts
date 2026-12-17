@@ -1,6 +1,6 @@
-export type AppRoute = '/' | '/services' | '/about' | '/contact';
+export type AppRoute = '/' | '/services' | '/about' | '/contact' | '/home-security' | '/business-security' | '/service-areas';
 
-const VALID_ROUTES: AppRoute[] = ['/', '/services', '/about', '/contact'];
+const VALID_ROUTES: AppRoute[] = ['/', '/services', '/about', '/contact', '/home-security', '/business-security', '/service-areas'];
 
 export function parseRoute(pathname: string): AppRoute {
   const cleaned = pathname.replace(/\/+$/, '') || '/';

@@ -20,37 +20,38 @@ export function Header({ currentRoute, onOpenQuoteModal }: HeaderProps) {
     <>
       {/* Slim Top Utility Bar */}
       <div className="bg-[#051836] text-slate-200 border-b border-white/10">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 text-xs">
-          <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-slate-300">
-            <div className="flex items-center gap-1.5">
-              <MapPin className="w-3.5 h-3.5 text-[#14d0fa] shrink-0" aria-hidden="true" />
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-1.5 sm:py-2 flex items-center justify-between gap-2 text-xs sm:text-sm">
+          <div className="flex items-center gap-x-3 text-slate-300 min-w-0">
+            <div className="hidden sm:flex items-center gap-1.5">
+              <MapPin className="w-3.5 h-3.5 text-slate-300 shrink-0" aria-hidden="true" />
               <span>{siteConfig.utilityBar.regionsText}</span>
             </div>
             <span className="hidden md:inline text-white/25" aria-hidden="true">|</span>
-            <div className="flex items-center gap-1.5 text-white font-semibold tabular-nums">
-              <Clock className="w-3.5 h-3.5 text-[#14d0fa] shrink-0" aria-hidden="true" />
-              <span>Trading Hours: {siteConfig.contact.hoursSummary}</span>
+            <div className="flex items-center gap-1.5 text-slate-200 font-medium tabular-nums truncate">
+              <Clock className="w-3.5 h-3.5 text-slate-300 shrink-0" aria-hidden="true" />
+              <span className="sm:hidden">JHB &amp; PTA · Mon–Fri 08:00–17:00</span>
+              <span className="hidden sm:inline">{siteConfig.contact.hoursSummary}</span>
             </div>
           </div>
 
-          <div className="flex items-center gap-4 sm:gap-5 shrink-0">
+          <div className="flex items-center gap-4 shrink-0">
             <a
               href={siteConfig.contact.whatsappHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden sm:inline-flex items-center gap-1.5 text-slate-300 hover:text-[#14d0fa] transition-colors tabular-nums whitespace-nowrap"
+              className="hidden sm:inline-flex items-center gap-1.5 text-[#ffb000] font-semibold hover:underline transition-colors tabular-nums whitespace-nowrap"
             >
-              <MessageCircle className="w-3.5 h-3.5 text-[#14d0fa]" aria-hidden="true" />
-              <span>WhatsApp Sales Department: {siteConfig.contact.whatsappDisplay}</span>
+              <MessageCircle className="w-3.5 h-3.5 text-[#ffb000]" aria-hidden="true" />
+              <span>WhatsApp: {siteConfig.contact.whatsappDisplay}</span>
             </a>
 
             <span className="hidden sm:inline text-white/25" aria-hidden="true">|</span>
 
             <a
               href={siteConfig.contact.phoneHref}
-              className="inline-flex items-center gap-1.5 text-white font-semibold hover:text-[#14d0fa] transition-colors tabular-nums whitespace-nowrap"
+              className="inline-flex items-center gap-1.5 text-white font-semibold hover:text-slate-200 transition-colors tabular-nums whitespace-nowrap"
             >
-              <Phone className="w-3.5 h-3.5 text-[#14d0fa]" aria-hidden="true" />
+              <Phone className="w-3.5 h-3.5 text-slate-300" aria-hidden="true" />
               <span>{siteConfig.contact.phoneDisplay}</span>
             </a>
           </div>
@@ -59,26 +60,26 @@ export function Header({ currentRoute, onOpenQuoteModal }: HeaderProps) {
 
       {/* Main Navigation Header */}
       <header className="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-xs">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-between gap-4 xl:gap-8">
-          {/* Zone 1: Prominent Eye-Catching Brand Logo */}
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2 flex items-center justify-between gap-3 xl:gap-8">
+          {/* Zone 1: Brand Logo */}
           <a
             href="/"
             onClick={(e) => {
               e.preventDefault();
               handleNavClick('/');
             }}
-            className="flex items-center shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0e4da4] rounded"
+            className="flex items-center shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#082452] rounded-lg"
             aria-label={siteConfig.companyName}
           >
             <img
               src={siteConfig.logo.src}
               alt={siteConfig.logo.alt}
-              className="h-14 sm:h-20 lg:h-[84px] xl:h-24 w-auto object-contain shrink-0"
+              className="h-11 sm:h-16 lg:h-[72px] w-auto object-contain shrink-0"
             />
           </a>
 
-          {/* Zone 2: Clean Navigation Links */}
-          <nav aria-label="Primary Navigation" className="hidden lg:flex items-center lg:gap-6 xl:gap-8">
+          {/* Zone 2: Primary Navigation Links */}
+          <nav aria-label="Primary Navigation" className="hidden lg:flex items-center lg:gap-7 xl:gap-8">
             {siteConfig.navigation.map((item) => {
               const isActive = currentRoute === item.path;
               return (
@@ -90,16 +91,16 @@ export function Header({ currentRoute, onOpenQuoteModal }: HeaderProps) {
                     handleNavClick(item.path);
                   }}
                   aria-current={isActive ? 'page' : undefined}
-                  className={`relative py-2 text-[15px] font-medium transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0e4da4] ${
+                  className={`relative py-2 text-base font-medium transition-colors whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#082452] ${
                     isActive
-                      ? 'text-[#0e4da4] font-semibold'
-                      : 'text-slate-700 hover:text-[#0e4da4]'
+                      ? 'text-[#082452] font-bold'
+                      : 'text-slate-700 hover:text-[#082452]'
                   }`}
                 >
                   {item.label}
                   {isActive && (
                     <span
-                      className="absolute inset-x-0 bottom-0 h-0.5 bg-[#0e4da4] rounded-full"
+                      className="absolute inset-x-0 bottom-0 h-0.5 bg-[#082452] rounded-full"
                       aria-hidden="true"
                     />
                   )}
@@ -107,34 +108,41 @@ export function Header({ currentRoute, onOpenQuoteModal }: HeaderProps) {
               );
             })}
 
-            {/* Stage 2 Online Store configurable hook */}
             {siteConfig.onlineStore.enabled && (
               <a
                 href={siteConfig.onlineStore.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="py-2 text-[15px] font-medium text-slate-700 hover:text-[#0e4da4] transition-colors whitespace-nowrap shrink-0"
+                className="py-2 text-base font-medium text-slate-700 hover:text-[#082452] transition-colors whitespace-nowrap shrink-0"
               >
                 {siteConfig.onlineStore.label}
               </a>
             )}
           </nav>
 
-          {/* Zone 3: Prominent Primary CTA + Mobile Trigger */}
-          <div className="flex items-center gap-3 shrink-0">
+          {/* Zone 3: Phone + Amber Get a Quote CTA + Mobile Trigger */}
+          <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+            <a
+              href={siteConfig.contact.phoneHref}
+              className="hidden xl:inline-flex items-center gap-2 px-3 py-2 text-base font-bold text-[#082452] hover:text-[#0e4da4] transition-colors tabular-nums whitespace-nowrap"
+            >
+              <Phone className="w-4 h-4 shrink-0" aria-hidden="true" />
+              <span>{siteConfig.contact.phoneDisplay}</span>
+            </a>
+
             <button
               type="button"
               onClick={() => onOpenQuoteModal()}
-              className="hidden sm:inline-flex items-center gap-1.5 px-6 py-3 text-sm font-bold text-white bg-[#0e4da4] hover:bg-[#082452] rounded-lg shadow-sm transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#00b8e6]"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 sm:px-5 sm:py-2.5 min-h-[40px] sm:min-h-[44px] text-sm sm:text-base font-bold text-slate-900 bg-[#ffb000] hover:bg-[#e59e00] rounded-lg shadow-xs transition-colors whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#082452]"
             >
               <span>{siteConfig.primaryCtaLabel}</span>
-              <ChevronRight className="w-4 h-4" aria-hidden="true" />
+              <ChevronRight className="w-4 h-4 hidden sm:inline" aria-hidden="true" />
             </button>
 
             <button
               type="button"
               onClick={() => setMobileOpen((prev) => !prev)}
-              className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg text-slate-700 hover:bg-slate-100 transition-colors cursor-pointer"
+              className="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-lg text-[#082452] hover:bg-slate-100 transition-colors cursor-pointer"
               aria-label={mobileOpen ? 'Close navigation menu' : 'Open navigation menu'}
               aria-expanded={mobileOpen}
             >
@@ -145,7 +153,7 @@ export function Header({ currentRoute, onOpenQuoteModal }: HeaderProps) {
 
         {/* Mobile Navigation Drawer */}
         {mobileOpen && (
-          <div className="lg:hidden border-t border-slate-200 bg-white px-4 py-4 space-y-2 shadow-lg">
+          <div className="lg:hidden border-t border-slate-200 bg-white px-4 py-4 space-y-3 shadow-lg">
             <nav aria-label="Mobile Navigation" className="flex flex-col space-y-1">
               {siteConfig.navigation.map((item) => {
                 const isActive = currentRoute === item.path;
@@ -158,9 +166,9 @@ export function Header({ currentRoute, onOpenQuoteModal }: HeaderProps) {
                       handleNavClick(item.path);
                     }}
                     aria-current={isActive ? 'page' : undefined}
-                    className={`px-3 py-2.5 rounded-lg text-base font-medium transition-colors ${
+                    className={`px-3 py-3 rounded-lg text-base font-medium transition-colors ${
                       isActive
-                        ? 'bg-[#f4f8fc] text-[#0e4da4] font-semibold'
+                        ? 'bg-[#f4f8fc] text-[#082452] font-bold'
                         : 'text-slate-700 hover:bg-slate-50'
                     }`}
                   >
@@ -174,7 +182,7 @@ export function Header({ currentRoute, onOpenQuoteModal }: HeaderProps) {
                   href={siteConfig.onlineStore.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50"
+                  className="px-3 py-3 rounded-lg text-base font-medium text-slate-700 hover:bg-slate-50"
                 >
                   {siteConfig.onlineStore.label}
                 </a>
@@ -182,18 +190,21 @@ export function Header({ currentRoute, onOpenQuoteModal }: HeaderProps) {
             </nav>
 
             <div className="pt-3 border-t border-slate-200 flex flex-col gap-2.5">
-              <div className="flex items-center justify-center gap-2 px-3 py-2 rounded-lg bg-[#f4f8fc] text-xs font-semibold text-[#082452] tabular-nums">
-                <Clock className="w-4 h-4 text-[#0e4da4] shrink-0" aria-hidden="true" />
-                <span>Trading Hours: {siteConfig.contact.hoursSummary}</span>
-              </div>
+              <a
+                href={siteConfig.contact.phoneHref}
+                className="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg border-2 border-[#082452] text-base font-bold text-[#082452] hover:bg-slate-50 tabular-nums"
+              >
+                <Phone className="w-4 h-4" aria-hidden="true" />
+                <span>Call {siteConfig.contact.phoneDisplay}</span>
+              </a>
               <a
                 href={siteConfig.contact.whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg border border-slate-200 text-sm font-semibold text-[#082452] hover:bg-slate-50"
+                className="inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg border-2 border-[#ffb000] bg-white text-base font-bold text-[#082452] hover:bg-[#ffb000]/15 tabular-nums"
               >
-                <MessageCircle className="w-4 h-4 text-[#0e4da4]" aria-hidden="true" />
-                <span className="tabular-nums">WhatsApp Sales Department: {siteConfig.contact.whatsappDisplay}</span>
+                <MessageCircle className="w-4 h-4 text-[#082452]" aria-hidden="true" />
+                <span>WhatsApp: {siteConfig.contact.whatsappDisplay}</span>
               </a>
               <button
                 type="button"
@@ -201,7 +212,7 @@ export function Header({ currentRoute, onOpenQuoteModal }: HeaderProps) {
                   setMobileOpen(false);
                   onOpenQuoteModal();
                 }}
-                className="inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-lg bg-[#0e4da4] text-white text-sm font-bold hover:bg-[#082452] cursor-pointer"
+                className="inline-flex items-center justify-center gap-1.5 px-4 py-3 rounded-lg bg-[#ffb000] hover:bg-[#e59e00] text-slate-900 text-base font-bold cursor-pointer"
               >
                 <span>{siteConfig.primaryCtaLabel}</span>
                 <ChevronRight className="w-4 h-4" aria-hidden="true" />

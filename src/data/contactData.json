@@ -1,81 +1,19 @@
 {
   "seoTitle": "Contact Quantico Security | Request a Quote",
-  "metaDescription": "Contact Quantico Security Solutions in Sandton for a fast quote on CCTV, alarms, gate motors & access control. Call 010 412 0070 or WhatsApp 060 997 4683.",
+  "metaDescription": "Request a quote or site assessment from Quantico Security Solutions in Sandton. Call 010 412 0070 or WhatsApp 060 997 4683 Mon–Fri 08:00–17:00.",
   "canonicalPath": "/contact",
-  "heroSlides": [
-    {
-      "id": "contact-slide-consultation",
-      "kicker": "Contact Our Sales & Technical Desk",
-      "headlinePrefix": "Request a Quote or",
-      "headlineHighlight": "Book a Site Assessment",
-      "description": "Speak to one of our sales consultants for expert advice and a tailored, obligation-free quotation.",
-      "metaNote": "Trading Hours: Mon – Fri, 08:00 – 17:00 · Sandton Head Office",
-      "image": {
-        "src": "/src/assets/images/hero_sandton_consultation_desk_1797061368922.jpg",
-        "alt": "Modern Sandton consultation boardroom showcasing dome CCTV camera, smart alarm keypad, RFID reader, and architectural floor plans",
-        "objectPosition": "object-center"
-      },
-      "primaryCta": {
-        "label": "Complete Quote Form",
-        "action": "scroll",
-        "targetId": "contact-quote-form"
-      },
-      "secondaryCta": {
-        "label": "Call 010 412 0070",
-        "action": "tel",
-        "href": "tel:+27104120070"
-      }
-    },
-    {
-      "id": "contact-slide-repairs",
-      "kicker": "Technical Support & Fault Diagnostics",
-      "headlinePrefix": "Fast Repairs for Alarms,",
-      "headlineHighlight": "CCTV & Gate Motors",
-      "description": "Experiencing false alarm triggers, offline cameras, electric fence voltage drops, or gate motor faults? Call 010 412 0070 for prompt diagnostic scheduling across Gauteng.",
-      "metaNote": "Honest component-level repair advice · Itemised written quotes",
-      "image": {
-        "src": "/src/assets/images/Repairs for Alarms.jpeg",
-        "alt": "Quantico technician testing an alarm control panel, backup battery, and adjacent dome CCTV camera with a multimeter and tablet",
-        "objectPosition": "object-[52%_center] md:object-center"
-      },
-      "primaryCta": {
-        "label": "Call 010 412 0070",
-        "action": "tel",
-        "href": "tel:+27104120070"
-      },
-      "secondaryCta": {
-        "label": "Log Repair Enquiry",
-        "action": "scroll",
-        "targetId": "contact-quote-form"
-      }
-    },
-    {
-      "id": "contact-slide-whatsapp",
-      "kicker": "Direct Sales Department Channels",
-      "headlinePrefix": "Message Our Sales Team",
-      "headlineHighlight": "Directly on WhatsApp",
-      "description": "Send photos of your existing driveway gate, entrance doors, or camera setup to our WhatsApp Sales Department (060 997 4683) or email sales@quanticosecurity.co.za.",
-      "metaNote": "sales@quanticosecurity.co.za · info@quanticosecurity.co.za",
-      "image": {
-        "src": "/src/assets/images/mobile_cctv_monitoring_1796995907104.jpg",
-        "alt": "Property owner checking live multi-camera CCTV feeds on a smartphone mobile app at dusk",
-        "objectPosition": "object-[72%_center] md:object-center"
-      },
-      "primaryCta": {
-        "label": "WhatsApp Sales Department",
-        "action": "whatsapp",
-        "href": "https://wa.me/27609974683"
-      },
-      "secondaryCta": {
-        "label": "Send Online Enquiry",
-        "action": "scroll",
-        "targetId": "contact-quote-form"
-      }
+  "hero": {
+    "kicker": "Contact Our Sales & Technical Desk",
+    "heading": "Request a Quote or Book a Site Assessment",
+    "description": "Speak directly with our Sandton technical desk for transparent advice and an itemised quotation for homes or commercial properties.",
+    "image": {
+      "src": "/src/assets/images/sa_service_intercom_installer_1797283368877.jpg",
+      "alt": "Electronic security technician in plain navy workwear connecting wiring inside a gate intercom station"
     }
-  ],
+  },
   "officeVisual": {
-    "src": "/src/assets/images/service_access_maglock_1796996345162.jpeg",
-    "alt": "Secured corporate office entrance with biometric access control and magnetic door lock in Sandton",
+    "src": "/src/assets/images/sa_property_business_access_1797283299018.jpg",
+    "alt": "Electronic security technician installing biometric access control at a Sandton corporate entrance",
     "caption": "Sandton Technical & Installation Desk · Nelson Mandela Square Precinct"
   },
   "form": {

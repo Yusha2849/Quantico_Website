@@ -10,6 +10,7 @@ import { QuoteModal } from './components/QuoteModal';
 import { AboutPage } from './pages/AboutPage';
 import { ContactPage } from './pages/ContactPage';
 import { HomePage } from './pages/HomePage';
+import { ServiceAreasPage } from './pages/ServiceAreasPage';
 import { ServicesPage } from './pages/ServicesPage';
 import { AppRoute, parseRoute } from './utils/router';
 
@@ -35,12 +36,16 @@ export default function App() {
 
   const renderPage = () => {
     switch (currentRoute) {
+      case '/home-security':
+      case '/business-security':
       case '/services':
-        return <ServicesPage onOpenQuoteModal={handleOpenQuoteModal} />;
+        return <ServicesPage currentRoute={currentRoute} onOpenQuoteModal={handleOpenQuoteModal} />;
       case '/about':
         return <AboutPage onOpenQuoteModal={handleOpenQuoteModal} />;
+      case '/service-areas':
+        return <ServiceAreasPage onOpenQuoteModal={handleOpenQuoteModal} />;
       case '/contact':
-        return <ContactPage />;
+        return <ContactPage onOpenQuoteModal={handleOpenQuoteModal} />;
       case '/':
       default:
         return <HomePage onOpenQuoteModal={handleOpenQuoteModal} />;
