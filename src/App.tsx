@@ -8,6 +8,7 @@ import { Footer } from './components/Footer';
 import { Header } from './components/Header';
 import { QuoteModal } from './components/QuoteModal';
 import { AboutPage } from './pages/AboutPage';
+import { CareersPage } from './pages/CareersPage';
 import { ContactPage } from './pages/ContactPage';
 import { HomePage } from './pages/HomePage';
 import { ServiceAreasPage } from './pages/ServiceAreasPage';
@@ -46,6 +47,8 @@ export default function App() {
         return <ServiceAreasPage onOpenQuoteModal={handleOpenQuoteModal} />;
       case '/contact':
         return <ContactPage onOpenQuoteModal={handleOpenQuoteModal} />;
+      case '/careers':
+        return <CareersPage onOpenQuoteModal={handleOpenQuoteModal} />;
       case '/':
       default:
         return <HomePage onOpenQuoteModal={handleOpenQuoteModal} />;

@@ -1,0 +1,250 @@
+{
+  "_comment_vacancies": "Edit the 'vacancies' array below to add, update, or remove open positions. Leave 'vacancies' empty ([]) to show the talent-pool message automatically.",
+  "seoTitle": "Careers at Quantico Security | Electronic Security Technicians",
+  "metaDescription": "Join Quantico Security Solutions in Sandton as a qualified CCTV, alarm, electric fencing, gate motor, or access control technician across Gauteng.",
+  "canonicalPath": "/careers",
+  "hero": {
+    "kicker": "Careers at Quantico",
+    "heading": "Join Our Technical Installation Team",
+    "description": "We are hiring qualified electronic security technicians to install, integrate, and repair CCTV, alarm, access control, electric fencing, and gate automation systems across Johannesburg, Sandton, and Pretoria.",
+    "ctaLabel": "Apply Now",
+    "image": {
+      "src": "/src/assets/images/Careers_hero.jpeg",
+      "alt": "Two electronic security installation technicians routing PVC conduit and sealing a junction box below an exterior dome CCTV camera"
+    }
+  },
+  "noticeBanner": {
+    "title": "Technical Recruitment Only",
+    "message": "We are recruiting qualified technicians, not security guards. Applications for guarding or armed-response positions cannot be considered."
+  },
+  "whyWorkHere": {
+    "eyebrow": "Technical Careers Across Gauteng",
+    "heading": "Why Work With Quantico Security Solutions",
+    "subheading": "An established electronic security installation and repair business focused strictly on hardware workmanship and long-term technical reliability.",
+    "cards": [
+      {
+        "title": "Hands-On Electronic Systems",
+        "description": "Install, commission, and troubleshoot CCTV cameras, intrusion alarms, biometric access control, maglocks, wall-top electric fencing, intercoms, gate motors, and boom gates.",
+        "icon": "wrench"
+      },
+      {
+        "title": "Dedicated Technical Crews",
+        "description": "Work within structured installation and repair teams focused on neat conduit work, fault diagnostics, and repair-first honesty—never guarding or patrol duties.",
+        "icon": "users"
+      },
+      {
+        "title": "Sandton Office, Gauteng Sites",
+        "description": "Coordinate out of our Sandton technical desk with active residential estate, private home, and commercial projects across Johannesburg, Sandton, Midrand, Centurion, and Pretoria.",
+        "icon": "building"
+      },
+      {
+        "title": "Over 10 Years Experience",
+        "description": "Join a company backed by more than 10 years of electronic security installations across Gauteng and consistent 5-star client feedback.",
+        "icon": "award"
+      }
+    ]
+  },
+  "vacanciesSection": {
+    "eyebrow": "Open Positions",
+    "heading": "Current Vacancies",
+    "subheading": "All positions listed below are editable placeholders for open technical roles. Select a role to pre-fill your application.",
+    "applyButtonLabel": "Apply for this role",
+    "requirementsHeading": "Key Requirements",
+    "emptyState": {
+      "heading": "No open vacancies right now – submit your CV to our talent pool",
+      "description": "We keep qualified electronic security technicians on file for upcoming projects across Johannesburg, Sandton, and Pretoria. Complete the application form below and select General application / talent pool.",
+      "ctaLabel": "Submit General Application"
+    }
+  },
+  "vacancies": [
+    {
+      "id": "cctv-alarm-technician",
+      "title": "CCTV & Alarm Installation Technician",
+      "location": "Sandton, Johannesburg & Pretoria",
+      "locality": "Sandton",
+      "type": "Full-time",
+      "datePosted": "2026-12-01",
+      "shortDescription": "Install, configure, and troubleshoot IP/HD CCTV camera systems, NVRs, wired and wireless alarm panels, and outdoor detection beams across residential and commercial properties.",
+      "requirements": [
+        "Proven hands-on experience installing and fault-finding IP/HD CCTV and intrusion alarm systems",
+        "Neat PVC conduit, trunking, and structured cabling workmanship",
+        "Valid PSIRA registration certificate and valid South African driver's licence",
+        "Mobile app configuration and client system handover proficiency"
+      ]
+    },
+    {
+      "id": "electric-fence-gate-motor-technician",
+      "title": "Electric Fencing & Gate Motor Technician",
+      "location": "Johannesburg, Sandton & Pretoria",
+      "locality": "Sandton",
+      "type": "Full-time",
+      "datePosted": "2026-12-01",
+      "shortDescription": "Complete new multi-strand wall-top electric fence installations, energiser repairs, sliding and swing gate motor installations, safety beams, and backup battery setups.",
+      "requirements": [
+        "Experience installing and servicing multi-strand electric fencing and energisers",
+        "Solid fault diagnostics on sliding/swing gate motors, PCBs, and battery backup units",
+        "Valid PSIRA registration certificate and valid South African driver's licence",
+        "Comfort working cleanly on ladders along residential and estate perimeter walls"
+      ]
+    },
+    {
+      "id": "access-control-intercom-technician",
+      "title": "Access Control & Intercom Technician",
+      "location": "Sandton, Johannesburg & Pretoria",
+      "locality": "Sandton",
+      "type": "Full-time",
+      "datePosted": "2026-12-01",
+      "shortDescription": "Install and maintain biometric access terminals, heavy-duty magnetic door locks, automated boom gates, audio/IP video intercoms, and GSM gate intercom systems.",
+      "requirements": [
+        "Practical installation experience with biometric readers, maglocks, and keypad access control",
+        "Experience configuring IP video, wired audio, and GSM intercom stations and boom gates",
+        "Valid PSIRA registration certificate and valid South African driver's licence",
+        "Strong communication skills for on-site testing and commercial handovers"
+      ]
+    }
+  ],
+  "checklistSection": {
+    "eyebrow": "Application Preparation",
+    "heading": "What You Need to Apply",
+    "subheading": "Prepare digital copies of your supporting documents before completing the form. Maximum 5 MB per file.",
+    "requiredHeading": "Required Documents",
+    "optionalHeading": "Optional but Encouraged",
+    "acceptedFormatsNote": "CV accepts PDF, JPG, PNG, DOC, or DOCX. All other documents accept PDF, JPG, or PNG (max 5 MB per file)."
+  },
+  "documents": {
+    "maxSizeMB": 5,
+    "required": [
+      {
+        "id": "cv",
+        "inputName": "cv",
+        "label": "Curriculum Vitae (CV)",
+        "description": "Up-to-date technical CV outlining electronic security systems installed and serviced.",
+        "accept": ".pdf,.jpg,.jpeg,.png,.doc,.docx",
+        "formatsLabel": "PDF, JPG, PNG, DOC, DOCX · Max 5 MB",
+        "required": true
+      },
+      {
+        "id": "id_copy",
+        "inputName": "id_copy",
+        "label": "Certified Copy of South African ID (or Passport + Valid Work Permit)",
+        "description": "Clear certified scan or photograph showing identity details and work authorisation where applicable.",
+        "accept": ".pdf,.jpg,.jpeg,.png",
+        "formatsLabel": "PDF, JPG, PNG · Max 5 MB",
+        "required": true
+      },
+      {
+        "id": "psira_cert",
+        "inputName": "psira_cert",
+        "label": "PSIRA Registration Certificate",
+        "description": "Valid Private Security Industry Regulatory Authority certificate.",
+        "accept": ".pdf,.jpg,.jpeg,.png",
+        "formatsLabel": "PDF, JPG, PNG · Max 5 MB",
+        "required": true
+      },
+      {
+        "id": "drivers_licence",
+        "inputName": "drivers_licence",
+        "label": "Valid Driver's Licence (Front and Back)",
+        "description": "Combined PDF or clear scan/photo showing both sides of your valid driver's licence.",
+        "accept": ".pdf,.jpg,.jpeg,.png",
+        "formatsLabel": "PDF, JPG, PNG · Max 5 MB",
+        "required": true
+      }
+    ],
+    "optional": [
+      {
+        "id": "trade_certs",
+        "inputName": "trade_certs",
+        "label": "Technical or Trade Qualifications & Certificates",
+        "description": "Electrical certificates, wireman's licence, CCTV/alarm/electric fence/gate motor product training.",
+        "accept": ".pdf,.jpg,.jpeg,.png",
+        "formatsLabel": "PDF, JPG, PNG · Max 5 MB",
+        "required": false
+      },
+      {
+        "id": "references",
+        "inputName": "references",
+        "label": "Reference Letters",
+        "description": "Written employment or project references from previous installation employers.",
+        "accept": ".pdf,.jpg,.jpeg,.png",
+        "formatsLabel": "PDF, JPG, PNG · Max 5 MB",
+        "required": false
+      },
+      {
+        "id": "police_clearance",
+        "inputName": "police_clearance",
+        "label": "Police Clearance Certificate",
+        "description": "Recent SAPS or accredited police clearance certificate if available.",
+        "accept": ".pdf,.jpg,.jpeg,.png",
+        "formatsLabel": "PDF, JPG, PNG · Max 5 MB",
+        "required": false
+      }
+    ]
+  },
+  "form": {
+    "eyebrow": "Submit Your Application",
+    "heading": "Technician Application Form",
+    "subheading": "Complete all required personal details, select your technical background, and attach your supporting documents.",
+    "generalPoolOption": "General application / talent pool",
+    "restrictedExperienceOption": "Security Guard / Armed Response / Patrol",
+    "restrictedNotice": {
+      "message": "Thank you for your interest. Quantico is currently recruiting qualified electronic security technicians only. We are not hiring security guards, so we cannot accept this application.",
+      "contactLinkLabel": "Visit our Contact page for general enquiries"
+    },
+    "fields": {
+      "fullNameLabel": "Full Name",
+      "fullNamePlaceholder": "e.g. Sipho Dlamini",
+      "phoneLabel": "Phone / Mobile Number",
+      "phonePlaceholder": "e.g. 082 555 0148",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "you@example.co.za",
+      "idNumberLabel": "ID or Passport Number",
+      "idNumberPlaceholder": "13-digit SA ID or passport number",
+      "areaLabel": "Area / Suburb You Live In",
+      "areaPlaceholder": "e.g. Randburg, Midrand, Centurion",
+      "positionLabel": "Position Applying For",
+      "positionPlaceholder": "Select a position...",
+      "yearsExperienceLabel": "Years of Technical Experience",
+      "yearsExperiencePlaceholder": "Select experience level...",
+      "primaryExperienceLabel": "Primary Technical Experience",
+      "primaryExperiencePlaceholder": "Select your primary technical background...",
+      "transportLabel": "Do you have your own reliable transport?",
+      "coverNoteLabel": "Short Cover Note (Optional)",
+      "coverNotePlaceholder": "Briefly outline the brands, panels, or gate/fence systems you work on most often and your notice period.",
+      "popiaLabel": "I consent to Quantico Security Solutions processing my personal information and documents for recruitment purposes in line with POPIA."
+    },
+    "yearsExperienceOptions": [
+      "Less than 1 year",
+      "1–2 years",
+      "3–5 years",
+      "6–10 years",
+      "10+ years"
+    ],
+    "primaryExperienceOptions": [
+      "CCTV installation & maintenance",
+      "Alarm systems",
+      "Access control & intercoms",
+      "Electric fencing",
+      "Gate motors & boom gates",
+      "Networking / Wi-Fi / structured cabling",
+      "General electrical / wiring",
+      "Other technical trade",
+      "Security Guard / Armed Response / Patrol"
+    ],
+    "transportOptions": [
+      "Yes",
+      "No"
+    ],
+    "submitLabel": "Submit Application",
+    "submittingLabel": "Submitting Application...",
+    "successTitle": "Application Submitted Successfully",
+    "successMessage": "Thank you for applying to Quantico Security Solutions. Your application and supporting documents have been sent to our Sandton recruitment desk for technical review.",
+    "fallbackErrorTitle": "Could Not Submit Online Right Now",
+    "fallbackErrorMessage": "We could not reach the application server from this environment. Please email your CV and supporting documents directly using the button below."
+  },
+  "closingCta": {
+    "heading": "Questions About Technical Roles?",
+    "subheading": "Contact our Sandton office during trading hours (Mon–Fri, 08:00–17:00) for general recruitment enquiries.",
+    "emailLabel": "Email Recruitment"
+  }
+}

@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
 import aboutData from '../data/aboutData.json';
+import careersData from '../data/careersData.json';
 import siteConfig from '../data/siteConfig.json';
 import servicesData from '../data/servicesData.json';
 
@@ -7,7 +8,7 @@ interface SEOHeadProps {
   title: string;
   description: string;
   canonicalPath: string;
-  schemaType?: 'localBusiness' | 'services' | 'about' | 'serviceAreas';
+  schemaType?: 'localBusiness' | 'services' | 'about' | 'serviceAreas' | 'careers';
 }
 
 const ALL_SERVICE_AREAS = Array.from(
@@ -122,6 +123,33 @@ export function SEOHead({ title, description, canonicalPath, schemaType = 'local
             text: faq.answer,
           },
         })),
+      });
+    }
+
+    if (schemaType === 'careers' && Array.isArray(careersData.vacancies) && careersData.vacancies.length > 0) {
+      careersData.vacancies.forEach((vacancy) => {
+        graph.push({
+          '@type': 'JobPosting',
+          title: vacancy.title,
+          description: `${vacancy.shortDescription} Requirements: ${vacancy.requirements.join('; ')}`,
+          datePosted: vacancy.datePosted,
+          employmentType: vacancy.type.toUpperCase().replace('-', '_'),
+          hiringOrganization: {
+            '@type': 'Organization',
+            '@id': `${siteConfig.domain}/#organization`,
+            name: siteConfig.companyName,
+            sameAs: siteConfig.domain,
+          },
+          jobLocation: {
+            '@type': 'Place',
+            address: {
+              '@type': 'PostalAddress',
+              addressLocality: vacancy.locality || siteConfig.contact.address.suburb,
+              addressRegion: siteConfig.contact.address.province,
+              addressCountry: siteConfig.contact.address.country,
+            },
+          },
+        });
       });
     }
 

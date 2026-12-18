@@ -10,6 +10,7 @@ interface PageHeroProps {
   quoteLabel?: string;
   compact?: boolean;
   imageObjectPosition?: string;
+  shiftCardLeft?: boolean;
 }
 
 export function PageHero({
@@ -22,6 +23,7 @@ export function PageHero({
   quoteLabel = 'Get a Quote',
   compact = false,
   imageObjectPosition = 'object-[center_20%] lg:object-center',
+  shiftCardLeft = false,
 }: PageHeroProps) {
   return (
     <section className="relative isolate bg-[#082452] border-b border-slate-200">
@@ -36,11 +38,21 @@ export function PageHero({
         aria-hidden="true"
       />
       <div
-        className={`max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center ${
+        className={`${
+          shiftCardLeft
+            ? 'max-w-[1680px] mx-auto px-4 sm:px-6 lg:px-6 xl:px-10'
+            : 'max-w-7xl mx-auto px-4 sm:px-6 lg:px-8'
+        } flex items-center ${
           compact ? 'lg:min-h-[430px]' : 'lg:min-h-[500px]'
         }`}
       >
-        <div className="bg-white py-6 px-4 sm:py-8 sm:px-6 lg:p-10 lg:my-10 lg:max-w-xl lg:rounded-xl lg:shadow-xl w-full -mx-4 sm:-mx-6 lg:mx-0">
+        <div
+          className={`bg-white py-6 px-4 sm:py-8 sm:px-6 ${
+            shiftCardLeft
+              ? 'lg:p-8 lg:my-10 lg:max-w-[400px] xl:max-w-[450px]'
+              : 'lg:p-10 lg:my-10 lg:max-w-xl'
+          } lg:rounded-xl lg:shadow-xl w-full -mx-4 sm:-mx-6 lg:mx-0`}
+        >
           {eyebrow && (
             <p className="mb-2 text-sm font-bold uppercase tracking-wider text-[#0e4da4]">
               {eyebrow}
