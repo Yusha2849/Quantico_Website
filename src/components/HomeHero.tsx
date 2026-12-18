@@ -67,7 +67,7 @@ export function HomeHero({ onQuote }: { onQuote: (service?: string) => void }) {
 
     const timer = window.setInterval(() => {
       setActiveIndex((prev) => (prev + 1) % HERO_SCENES.length);
-    }, 2000);
+    }, 5000);
 
     return () => window.clearInterval(timer);
   }, [isCardHovered]);

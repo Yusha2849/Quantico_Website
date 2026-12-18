@@ -190,10 +190,14 @@
         "Whether you need high-definition CCTV installation in Johannesburg and Sandton, compliant wall-top electric fencing in Pretoria, or fast fault diagnostics for gate automation across Gauteng, we begin with an honest on-site assessment and an itemised written quote. We repair existing hardware wherever practical and never recommend unnecessary replacements."
       ],
       "ctaLabel": "Book Your Site Assessment",
+      "communicationCard": {
+        "title": "Job Management & Real-Time ETA Updates",
+        "body": "Clear communication via our job management system, keeping our clients well informed of ETAs so you know who is arriving and when the team is en route to site."
+      },
       "image": {
         "src": "/src/assets/images/sa_track_record_installers_1797283298984.jpg",
         "alt": "Two electronic security technicians routing white PVC conduit and sealing a junction box below a dome CCTV camera",
-        "caption": "Guaranteed workmanship commissioning"
+        "caption": "Guaranteed workmanship commissioning — all sites managed by operations manager"
       },
       "metrics": [
         {

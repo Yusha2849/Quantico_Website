@@ -32,6 +32,7 @@ export function HomePage({ onOpenQuoteModal }: HomePageProps) {
         <ul className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-wrap justify-center gap-x-10 gap-y-2.5 text-base font-bold text-[#082452] text-center">
           <li>Over 10 years of experience</li>
           <li>Johannesburg, Pretoria & Surrounding Areas</li>
+          <li>1000+ Installations</li>
           <li>
             <a
               href="https://maps.app.goo.gl/kVZ67tZ95wRr9jPd9"
@@ -154,17 +155,28 @@ export function HomePage({ onOpenQuoteModal }: HomePageProps) {
       {/* 5. Verified Track Record & Technical Installation Showcase */}
       <section className="bg-[#f4f8fc] py-14 sm:py-16 lg:py-20 border-y border-slate-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10">
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end">
-            <div className="lg:col-span-6 space-y-3">
-              <p className="text-sm font-bold tracking-wider uppercase text-[#0e4da4]">
-                {homeData.sections.trustSignals.eyebrow}
-              </p>
-              <h2 className="text-3xl sm:text-4xl font-extrabold text-[#082452] tracking-tight leading-tight text-balance">
-                {homeData.sections.trustSignals.heading}
-              </h2>
-              <h3 className="text-lg sm:text-xl font-bold text-[#0e4da4] leading-snug">
-                {homeData.sections.trustSignals.subheading}
-              </h3>
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+            <div className="lg:col-span-6 space-y-4">
+              <div className="space-y-3">
+                <p className="text-sm font-bold tracking-wider uppercase text-[#0e4da4]">
+                  {homeData.sections.trustSignals.eyebrow}
+                </p>
+                <h2 className="text-3xl sm:text-4xl font-extrabold text-[#082452] tracking-tight leading-tight text-balance">
+                  {homeData.sections.trustSignals.heading}
+                </h2>
+                <h3 className="text-lg sm:text-xl font-bold text-[#0e4da4] leading-snug">
+                  {homeData.sections.trustSignals.subheading}
+                </h3>
+              </div>
+
+              <div className="rounded-xl border border-slate-200 bg-white p-5 border-l-4 border-l-[#082452] shadow-2xs space-y-1.5">
+                <p className="text-sm font-extrabold uppercase tracking-wide text-[#082452]">
+                  {homeData.sections.trustSignals.communicationCard.title}
+                </p>
+                <p className="text-base text-slate-700 leading-relaxed">
+                  {homeData.sections.trustSignals.communicationCard.body}
+                </p>
+              </div>
             </div>
 
             <div className="lg:col-span-6 space-y-4">
