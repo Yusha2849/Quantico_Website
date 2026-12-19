@@ -32,7 +32,7 @@ const HERO_SCENES: HeroScene[] = [
   },
   {
     id: 'electric-fence',
-    src: '/assets/aistudio/Electric-fence-installation_aafacd06.jpeg',
+    src: '/assets/aistudio/Electric-fence-installation_aafacd06.png',
     alt: 'Technician testing multi-strand wall-top electric fencing voltage along a residential boundary wall',
     objectPosition: 'object-[60%_20%] lg:object-center',
     title: 'Wall-top electric fencing installed and repaired across Gauteng',

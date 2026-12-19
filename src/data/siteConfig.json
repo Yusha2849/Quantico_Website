@@ -48,9 +48,9 @@
   },
   "navigation": [
     { "label": "Home", "path": "/" },
-    { "label": "About", "path": "/about" },
+    { "label": "About Us", "path": "/about" },
     { "label": "Services", "path": "/services" },
-    { "label": "Contact", "path": "/contact" },
+    { "label": "Contact Us", "path": "/contact" },
     { "label": "Careers", "path": "/careers" }
   ],
   "primaryCtaLabel": "Get a Quote",

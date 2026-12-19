@@ -56,8 +56,10 @@ interface FormErrors {
 }
 
 const MAX_FILE_BYTES = careersData.documents.maxSizeMB * 1024 * 1024;
+const UPLOADABLE_REQUIRED_DOCUMENTS: DocumentSpec[] =
+  careersData.documents.required.filter((doc) => doc.id !== 'id_copy');
 const ALL_DOCUMENTS: DocumentSpec[] = [
-  ...careersData.documents.required,
+  ...UPLOADABLE_REQUIRED_DOCUMENTS,
   ...careersData.documents.optional,
 ];
 
@@ -210,7 +212,7 @@ export function CareersForm({ selectedPosition = '' }: CareersFormProps) {
       nextErrors.popiaConsent = 'Please confirm POPIA consent before submitting.';
     }
 
-    for (const doc of careersData.documents.required) {
+    for (const doc of UPLOADABLE_REQUIRED_DOCUMENTS) {
       if (!files[doc.inputName]) {
         nextFileErrors[doc.inputName] = `Please attach your ${doc.label}.`;
       }

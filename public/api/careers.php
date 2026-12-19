@@ -172,12 +172,6 @@ $documentSlots = [
             'application/x-ole-storage',
         ],
     ],
-    'id_copy' => [
-        'label' => 'Certified ID / Passport & Work Permit',
-        'required' => true,
-        'extensions' => ['pdf', 'jpg', 'jpeg', 'png'],
-        'mimes' => ['application/pdf', 'image/jpeg', 'image/png'],
-    ],
     'psira_cert' => [
         'label' => 'PSIRA Registration Certificate',
         'required' => true,
